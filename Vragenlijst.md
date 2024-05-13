@@ -11,6 +11,10 @@
 - Hoe gaan we het maken? (NPM, Express, Liquid, etc.)
 - Waar wordt het op gehost?
 
+# Design
+- Kunt u door het design heen lopen, uitleggen wat de bedoeling is?
+- Mogen we een design maken of moeten we aar aan houden?
+
 # Communicatie
 - Wanneer plannen we meetings in? (Plan gelijk voor elke week)
 - Wie wordt ons contactpersoon binnen de OBA?
