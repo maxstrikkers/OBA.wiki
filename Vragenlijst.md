@@ -1,4 +1,5 @@
 # Algemeen
+- Mogen we dit gesprek opnemen?
 - Wat is jouw verwachting van het eindproduct?
 - Waar op wordt het product getoond? (Website of tablet in de bieb) -> Moet het product responsive zijn?
 - Wat is de staat van het huidige product? -> Wat hebben ze al?
