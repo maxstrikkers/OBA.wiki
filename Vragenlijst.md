@@ -12,7 +12,7 @@
 - Waar wordt het op gehost?
 
 # Design
-- Kunt u door het design heen lopen, uitleggen wat de bedoeling is?
+- Kan je door het design heen lopen, uitleggen wat de bedoeling is?
 - Mogen we een design maken of moeten we aar aan houden?
 
 # Communicatie
