@@ -21,3 +21,11 @@
 - Vertel aan hem wat de teamindeling is van ons team.
 - Beschikbaarheid en hoe te bereiken.
 - Wat zijn de deadlines? -> Wanneer presenteren wij nieuw werk?
+
+# Antwoorden
+
+- Het moet responsive zijn. Voor alle apparaten.
+- Communicatie via teams en als dit niet werkt whatsapp.
+- Minimalistisch genoeg zijn.
+- Zelf een design bouwen met als inspiratie het design dat al gegeven is.
+
