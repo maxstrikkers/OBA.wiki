@@ -4,7 +4,7 @@
 * E-mail: m.vos@oba.nl
 * Mobiel: +31634500414
 
-# Uitdaging
+# Opdracht
 Oba wilt een laagdrempelige zoekfunctie om voor elke gebruiker zoeken makkelijker te maken. 
 
 # Achtergrond
