@@ -7,4 +7,4 @@ Onze opdracht voor de is "OBA Laagdrempelig zoeken". In het kort gaat het over h
 Onze uitdaging is dus het bouwen van een zoekmachine die toegankelijk is voor alle gebruikers van de OBA.
 
 ## Inhoudsopgave
-* [Week 1]()
+* [Week 1](https://github.com/maxstrikkers/OBA/wiki/Week-1)
