@@ -8,7 +8,7 @@
 Onze opdracht voor de is "OBA Laagdrempelig zoeken". In het kort gaat het over het bouwen van een zoekmachine voor alle informatie die de OBA in het bezit heeft, en dat is een hoop. Waar de OBA tegenaan loopt is dat veel van de gebruikers niet erg digitaal vaardig zijn, ze weten bijvoorbeeld niet zo goed hoe je een zoekmachine goed aanstuurt. Ook hebben zij vaak te maken met verouderde devices.
 
 # Achtergrond
-oba
+De Openbare Bibliotheek Amsterdam is van, voor en door Amsterdammers en al meer dan honderd jaar een onmisbare basisvoorziening in de regio Amsterdam. Met 29 vestigingen vormt de OBA gastvrije, laagdrempelige en veilige plekken in alle wijken waar mensen elkaar ontmoeten en iedereen vrij toegang heeft tot kennis, informatie en cultuur.
 
 # Doelstelling
 Op dit moment heeft de Oba een zoekfunctie op hun website. Maar die is niet goed genoeg. Sommige gebruikers kunnen ermee overweg en sommige niet. De gebruikers die gebruik maken van de zoekmachine is divers. De 1 kan goed omgaan met computers terwijl de andere een computer achterstand heeft. 
