@@ -20,5 +20,9 @@ Omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan
 
 # Randvoorwaarden
 
+Met de opdrachtgever hebben we een aantal randvoorwaarden afgesproken:
+- gebruik maken van TypeSense en de OBA API
+- gebruik maken van de styleguide van de OBA
+- Wekelijks de voortgang bespreken met de opdrachtgever
 
 
