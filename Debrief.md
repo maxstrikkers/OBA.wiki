@@ -4,22 +4,21 @@
 * E-mail: m.vos@oba.nl
 * Mobiel: +31634500414
 
-# Opdracht
-Oba wilt een laagdrempelige zoekfunctie om voor elke gebruiker zoeken makkelijker te maken. 
+# Aanleiding
+Onze opdracht voor de is "OBA Laagdrempelig zoeken". In het kort gaat het over het bouwen van een zoekmachine voor alle informatie die de OBA in het bezit heeft, en dat is een hoop. Waar de OBA tegenaan loopt is dat veel van de gebruikers niet erg digitaal vaardig zijn, ze weten bijvoorbeeld niet zo goed hoe je een zoekmachine goed aanstuurt. Ook hebben zij vaak te maken met verouderde devices.
 
 # Achtergrond
 oba
 
-# Aanleiding
-probleemstelling, waarom doen we dit?
+# Doelstelling
+Op dit moment heeft de Oba een zoekfunctie op hun website. Maar die is niet goed genoeg. Sommige gebruikers kunnen ermee overweg en sommige niet. De gebruikers die gebruik maken van de zoekmachine is divers. De 1 kan goed omgaan met computers terwijl de andere een computer achterstand heeft. 
 
-mensen hebben een achterstand bla bla
-
-# doelstelling
-dat zoeken makkelijker gaat
+Aan ons de taak om dat te verbeteren zodat straks alle gebruikers goed op weg kunnen met de zoekmachine. 
 
 # Oplevering
+Omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan de zoekmachine. Relevante data wordt dan teruggegeven aan de user. Dit kan door conversatie en klassiek filteren. Het is belangrijk dat het zoeken allebei kan qua AI en filteren.
 
 # Randvoorwaarden
+
 
 
