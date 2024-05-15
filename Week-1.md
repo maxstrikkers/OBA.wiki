@@ -6,6 +6,11 @@ Daar nam hij ons mee naar de 8e verdieping om te praten over de opdracht. Hij ve
 
 Van het gesprek is er een opname en een [genoteerde versie](https://github.com/maxstrikkers/OBA/wiki/14%E2%80%905%E2%80%9024).
 
+
+## Als basis wordt dit van ons verwacht:
+
+Omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan de zoekmachine. Relevante data wordt dan teruggegeven aan de user. Dit kan door conversatie en klassiek filteren. Het is belangrijk dat het zoeken allebei kan qua AI en filteren. Tip: Sta niet stil met alleen het zoeken, het moet een hele beleving zijn. Dat is ook belangrijk.
+
 We hebben de volgende dag samen gebrainstormt over ideeen voor het design en er zijn een aantal schetsen gemaakt.
 
 <img src="./media/eersteSchetsen.jpg" width="500px" alt="Schets">
@@ -13,7 +18,3 @@ We hebben de volgende dag samen gebrainstormt over ideeen voor het design en er 
 <img src="./media/eersteSchetsen2.jpg" width="500px" alt="Schets">
 
 Het idee is nu dat we deze week gaan werken aan het verder uitwerken van de schetsen en volgende week een aantal net uitgewerkte concepten in figma kunnen laten zien aan Mark om dat samen te kijken wat zou werken en wat niet.
-
-## Als basis wordt dit van ons verwacht:
-
-Omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan de zoekmachine. Relevante data wordt dan teruggegeven aan de user. Dit kan door conversatie en klassiek filteren. Het is belangrijk dat het zoeken allebei kan qua AI en filteren. Tip: Sta niet stil met alleen het zoeken, het moet een hele beleving zijn. Dat is ook belangrijk.
