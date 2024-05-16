@@ -18,3 +18,6 @@ We hebben de volgende dag samen gebrainstormd over ideeën voor het design en er
 <img src="./media/eersteSchetsen2.jpg" width="500px" alt="Schets">
 
 Het idee is nu dat we deze week gaan werken aan het verder uitwerken van de schetsen en volgende week een aantal net uitgewerkte concepten in figma kunnen laten zien aan Mark om dat samen te kijken wat zou werken en wat niet.
+
+# Design
+
