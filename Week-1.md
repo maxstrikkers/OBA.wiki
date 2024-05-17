@@ -23,6 +23,8 @@ Het idee is nu dat we deze week gaan werken aan het verder uitwerken van de sche
 Van de schetsen waren wij bezig gegaan met het maken van een wireframe. Daar hadden wij 2 versies van gemaakt.
 
 ## Versie 1
+<img src="./media/v1-1.jpg" width="500px" alt="V1">
+<img src="./media/v1-2.jpg" width="500px" alt="V1">
 
 ## Versie 2
 We gingen verder kijken naar ideeën en kwamen op het idee om een Robot toe te voegen aan het design waarbij wij kwamen op het volgende design. De robot moet de gebruiker helpen om beter persoonlijke interactie aan te gaan. 
