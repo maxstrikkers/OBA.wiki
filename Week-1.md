@@ -20,11 +20,16 @@ We hebben de volgende dag samen gebrainstormd over ideeën voor het design en er
 Het idee is nu dat we deze week gaan werken aan het verder uitwerken van de schetsen en volgende week een aantal net uitgewerkte concepten in figma kunnen laten zien aan Mark om dat samen te kijken wat zou werken en wat niet.
 
 # Design
-Van de schetsen waren wij bezig gegaan met het maken van een wireframe. Daar hadden wij 2 versies van gemaakt.
+Van de schetsen waren wij bezig gegaan met het maken van een wireframe. Daar hadden wij 2 versies van gemaakt. 
 
 ## Versie 1
+De eerste is een split scherm met de chat en resultaten apart. 2e is dat de chat is als een pop-up.
+
 <img src="./media/v1-1.png" width="500px" alt="V1">
 <img src="./media/v1-2.png" width="500px" alt="V1">
 
 ## Versie 2
-We gingen verder kijken naar ideeën en kwamen op het idee om een Robot toe te voegen aan het design waarbij wij kwamen op het volgende design. De robot moet de gebruiker helpen om beter persoonlijke interactie aan te gaan. 
+We gingen verder kijken naar ideeën en kwamen op het idee om een Robot toe te voegen aan het design waarbij wij kwamen op het volgende design. De robot moet de gebruiker helpen om beter persoonlijke interactie aan te gaan. De desktop en mobiel versie is gemaakt. 
+
+<img src="./media/v2-1.png" width="500px" alt="V1">
+<img src="./media/v2-2.png" width="500px" alt="V1">
