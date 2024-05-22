@@ -10,3 +10,4 @@ Om te zien wie wat doet, hebben wij een [Trello](https://trello.com/b/wH97QJ5V/o
 
 ## Inhoudsopgave
 * [Week 1](https://github.com/maxstrikkers/OBA/wiki/Week-1)
+* [Week 2](https://github.com/maxstrikkers/OBA/wiki/Week-2)
