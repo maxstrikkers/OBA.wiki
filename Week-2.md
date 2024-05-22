@@ -1,7 +1,7 @@
 # Statische HTML
 Deze week begonnen wij met het bouwen van het design. We begonnen met afspraken maken over de structuur. Daarvoor schrijven wij onze titels met camelCase. En hebben wij voor elke partial een aparte CSS bestand om het overzichtelijk te houden.
 
-<img src="./media/code-1.jpg" width="500px" alt="Code 1">
+<img src="./media/code-1.png" width="500px" alt="Code 1">
 
 Wanneer wij naar de opdrachtgever gaan hebben wij het volgende al gebouwd:
 
