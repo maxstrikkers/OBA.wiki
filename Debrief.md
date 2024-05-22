@@ -16,11 +16,14 @@ Op dit moment heeft de Oba een zoekfunctie op hun website. Maar die is niet goed
 Aan ons de taak om dat te verbeteren zodat straks alle gebruikers goed op weg kunnen met de zoekmachine. 
 
 # Oplevering
-Omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan de zoekmachine. Relevante data wordt dan teruggegeven aan de user. Dit kan door conversatie en klassiek filteren. Het is belangrijk dat het zoeken allebei kan qua AI en filteren.
+Omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan de zoekmachine. Relevante data wordt dan teruggegeven aan de user. Dit kan door conversatie en klassiek filteren. Het is belangrijk dat de gebruiker kan zoeken met de chatbot en ook kan filteren.
 
 # Randvoorwaarden
 
 Met de opdrachtgever hebben we een aantal randvoorwaarden afgesproken:
+- Er moet een functionele chatbot komen die met behulp van AI iets kan vinden binnen de OBA
+- Het moet mogelijk zijn om te filteren en te sorteren
+- 
 - gebruik maken van TypeSense en de OBA API
 - gebruik maken van de styleguide van de OBA
 - Wekelijks de voortgang bespreken met de opdrachtgever
