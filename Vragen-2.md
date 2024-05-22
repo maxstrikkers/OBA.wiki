@@ -1,6 +1,6 @@
-* API Key
-* Feedback on design
-* Server side requests
-* Chat history / Login
-* Refresht, moet chat bewaard blijven?
-* PPN Nummer van het boek, Code van boek, How can we get that code?
+* Wat vind je van het design?
+* Zouden wij de open API key mogen? Hva heeft hem niet. Wij hebben het gevraagd.
+* Hebben jullie een login systeem en willen jullie een chat history?
+* Als je de pagina refresht moet de huidige chat blijven bestaan?
+* Hoe komen wij aan het nummer van het boek?
+* Wat is het proces 
