@@ -20,4 +20,59 @@ Hierbij is de zoekbalk bovenaan, de chat staat links en resultaten rechts. Aan d
 # Liquid
 In onze template enging gebruikten wij eerst EJS. Wij hadden besloten om over te stappen naar Liquid omdat EJS veroudert is en er worden niet meer updates uitgevoerd. 
 
-# Data
+# Chatbot JS
+In de vorige week en deze week begonnen we met het bouwen van de chatbot om data mee te geven van de gebruiker. Tot nu toe hebben wij dit:
+
+```js
+document.querySelectorAll('form.suggested-form, form.search-form').forEach(form => {
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const bubbles = document.querySelectorAll('.bubble');
+        let bubbleData = [];
+        bubbles.forEach(bubble => {
+            const isRight = bubble.classList.contains('right');
+            const isLeft = bubble.classList.contains('left');
+            // Voeg de bubble data toe met de juiste class
+            if (isRight || isLeft) {
+                bubbleData.push({
+                    content: bubble.innerText,
+                    class: isRight ? 'right' : 'left'
+                });
+            }
+        });
+
+        const formData = new FormData(this);
+        const url = this.action;
+
+        const data = {};
+        formData.forEach((value, key) => {
+            data[key] = value;
+        });
+
+        data.bubbles = bubbleData;
+
+        fetch(url, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(data)
+        })
+        .then(response => response.text())
+        .then(html => {
+            document.getElementById('chatbot-main').innerHTML = html;
+        })
+        .catch(error => console.error('Error:', error));
+    });
+});
+```
+
+Deze code doet het volgende:
+
+- Het onderschept de verzending van specifieke formulieren (suggested-form en search-form).
+- Het voorkomt de standaard submit-actie om aangepaste verwerking mogelijk te maken.
+- Het verzamelt extra gegevens van elementen met de klasse bubble op de pagina.
+- Het verzamelt de formuliergegevens en voegt de extra gegevens toe.
+- Het stuurt deze gecombineerde gegevens via een POST-request naar de server.
+- Het gebruikt de respons van de server om de chatbot bij te werken zonder de hele pagina te herladen.
