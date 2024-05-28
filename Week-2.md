@@ -14,7 +14,7 @@ Elke woensdag hebben wij een meeting met de opdrachtgever. Deze week gingen wij 
 
 <img src="./media/mark-1.jpg" width="700px" alt="Mark 1">
 
-Nadat we de vragen hadden beantwoord, lieten wij het design zien en de code. Ze vonden het een leuk design maar vroegen zich af of de Robot niet te veel afleidt. Ook vroegen zij zich af hoe de AI zich gaat gedragen. Is de AI vriendelijk of sarcastisch? Dat is ook iets waar wij naar moeten kijken. Het hele gesprek is uitgetypte. 
+Nadat we de vragen hadden beantwoord, lieten wij het design zien en de code. Ze vonden het een leuk design maar vroegen zich af of de Robot niet te veel afleidt. Ook vroegen zij zich af hoe de AI zich gaat gedragen. Is de AI vriendelijk of sarcastisch? Dat is ook iets waar wij naar moeten kijken. Het hele gesprek is [uitgetypte](https://github.com/maxstrikkers/OBA/wiki/22%E2%80%905%E2%80%9024). 
 
 Met de opdrachtgever is een To do lijstje gemaakt voor de komende week:
 
