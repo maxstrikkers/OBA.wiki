@@ -1,3 +1,6 @@
 - Design
 - AI API Key
+- Oba API key
+- Plaatjes API Key
+- Chat GPT 4.0
 - Benodigdheid van nieuwe chat
