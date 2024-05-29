@@ -1,0 +1,3 @@
+- Design
+- AI API Key
+- Benodigdheid van nieuwe chat
