@@ -82,5 +82,5 @@ Met de opdrachtgever hadden wij gepraat over het design. Hij vond de versie van 
 
 <img src="./media/v5-1.png" width="700px" alt="V 5">
 
-Met de opdrachtgever hadden wij ook Type sense geregeld. Mark had ons end points gegeven waardoor wij nu
+Met de opdrachtgever hebben wij verbinding tussen onze website en hun Type Sense cloud gelegd. Wij hebben van Mark de Type Sense key gekregen. Samen met de Chat GPT-model id. en hun Type Sense url. De end points zijn werkend. En we kunnen data ophalen van uit hun type sense database. Ook krijgen wij een door ChatGPT gegenereerd antwoord terug. 
 
