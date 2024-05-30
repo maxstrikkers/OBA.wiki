@@ -76,3 +76,7 @@ Deze code doet het volgende:
 - Het verzamelt de formuliergegevens en voegt de extra gegevens toe.
 - Het stuurt deze gecombineerde gegevens via een POST-request naar de server.
 - Het gebruikt de respons van de server om de chatbot bij te werken zonder de hele pagina te herladen.
+
+# 3e meeting
+Met de opdrachtgever hadden wij gepraat over het design. Hij vond de versie van maandag die voor de 2e keer werd gestuurd nog niet helemaal. Hij legde duidelijker uit wat hij wilde in het design. Op dit moment hadden wij een apart filter menu. Hij wilt graag dat het filter menu in de chat wordt getoond. Nu dat wij dat duidelijk begrijpen had Stef een design gemaakt bij de opdrachtgever waardoor wij meteen feedback konden ontvangen. Hij vond het design goed en gaan hierop verder.
+
