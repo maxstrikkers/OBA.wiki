@@ -1,6 +1,92 @@
 # Testen
-Op de eerste dag hadden wij een gesprek met onze coach Tamara van waar staan wij en wat nu? We hebben de interface, het design is nog niet 100% akkoord. De vraag is nog: Gaan we apart filteren of gaan wij filteren via de chat bot? De opdrachtgever wilt dat wel maar wij vinden dat niet een goede oplossing. Wat wij met Tamara hebben besproken is om een A/B test te doen met de gebruikers. Daarvoor hebben wij een [vragenlijst]() opgesteld voor het testen. Wij gaan nog kijken wanneer wij dit gaan doen. 
+Op de eerste dag hadden wij een gesprek met onze coach Tamara van waar staan wij en wat nu? We hebben de interface, het design is nog niet 100% akkoord. De vraag is nog: Gaan we apart filteren of gaan wij filteren via de chat bot? De opdrachtgever wilt dat wel, maar wij vinden dat niet een goede oplossing. Wat wij met Tamara hebben besproken is om een A/B test te doen met de gebruikers. Daarvoor hebben wij een [vragenlijst]() opgesteld voor het testen. Wij gaan nog kijken wanneer wij dit gaan doen. 
 
 # Werkende zoekfunctie
-We hebben er voor gezorgd dat alle data die we terugkrijgen van AI ingeladen word in de chatbot op de pagina. 
+We hebben er voor gezorgd dat alle data die we terugkrijgen van AI ingeladen wordt in de chatbot op de pagina. Tot nu toe hebben wij dit: 
+
+```js
+document.querySelectorAll('form.suggested-form, form.search-form').forEach(form => {
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        const data = {};
+
+        if (form.classList.contains('suggested-form')) {
+            const formData = event.submitter.value;
+            data['query'] = formData;
+        } else if (form.classList.contains('search-form')) {
+            const formData = new FormData(this);
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+
+            const chatbotMain = document.getElementById('chatbot-main');
+            const bubble = document.createElement('div');
+            bubble.className = `right temporaryBubble`;
+            bubble.innerHTML = `<p>${document.getElementById('search-bar').value}</p>`;
+            chatbotMain.appendChild(bubble);
+            document.getElementById('search-bar').value = '';
+        }
+
+        // Verzamelen van bestaande chatbubbels
+        const bubbles = document.querySelectorAll('.bubble');
+        let bubbleData = [];
+        bubbles.forEach(bubble => {
+            const isRight = bubble.classList.contains('right');
+            const isLeft = bubble.classList.contains('left');
+            if (isRight || isLeft) {
+                bubbleData.push({
+                    content: bubble.innerText,
+                    class: isRight ? 'right' : 'left'
+                });
+            }
+        });
+
+        data.bubbles = bubbleData;
+        const url = this.action;
+
+        // Versturen van de gegevens via een fetch-aanroep
+        fetch(url, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(data)
+        })
+        .then(response => response.json())
+        .then(data => {
+            const existingChats = document.querySelectorAll('.bubble');
+            existingChats.forEach(chat => {
+                chat.remove();
+            })
+            const messageData = data.messages
+            messageData.forEach(message => {
+                const chatbotMain = document.getElementById('chatbot-main');
+                const bubble = document.createElement('div');
+                bubble.className = `bubble ${message.class}`;
+                bubble.innerHTML = `<p>${message.content}</p>`;
+                chatbotMain.appendChild(bubble);
+            });
+            const temporaryElements = document.querySelectorAll('.temporaryBubble');
+            temporaryElements.forEach(element => {
+                element.remove();
+            });
+            scrollToBottom('chatbot-main');
+        })
+        .catch(error => console.error('Error:', error));
+
+        document.getElementById('suggested-form').classList.add('hidden');
+    });
+});
+```
+
+De code doet het volgende:
+
+- Voegt submit-event listeners toe aan suggested-form en search-form formulieren.
+- Voorkomt standaard submit-gedrag.
+- Voor suggested-form: Verzamelt submit-knop waarde in data.query.
+- Voor search-form: Verzamelt formuliergegevens en maakt tijdelijke chatbubbel.
+- Verzamelt bestaande chatbubbels en voegt deze toe aan data.bubbles.
+- Stuurt gegevens als JSON naar de server via fetch-aanroep.
+- Verwerkt serverrespons: vervangt chatbubbels en verwijdert tijdelijke elementen.
+- Verbergt het suggested-form formulier.
 
