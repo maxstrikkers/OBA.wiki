@@ -118,3 +118,6 @@ Deze code doet het volgende:
 - Voert een zoekopdracht uit met de query.
 - Voegt het antwoord van de zoekopdracht toe aan de conversatie.
 - Logt het antwoord en stuurt de bijgewerkte conversatie terug naar de client.
+
+# Resultaten
+
