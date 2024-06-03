@@ -4,7 +4,9 @@ Op de eerste dag hadden wij een gesprek met onze coach Tamara van waar staan wij
 # Werkende zoekfunctie
 We hebben er voor gezorgd dat alle data die we terugkrijgen van AI ingeladen wordt in de chatbot op de pagina. Tot nu toe hebben wij dit: 
 
+<img src="./media/result-1.png" width="700px" alt="Result 1">
 
+Je kan titel intypen, je krijgt reactie terug van Chat gpt en de boeken worden getoond. Nut nog alleen met title. 
 
 ```js
 document.querySelectorAll('form.suggested-form, form.search-form').forEach(form => {
