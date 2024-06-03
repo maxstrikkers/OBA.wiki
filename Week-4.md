@@ -4,6 +4,8 @@ Op de eerste dag hadden wij een gesprek met onze coach Tamara van waar staan wij
 # Werkende zoekfunctie
 We hebben er voor gezorgd dat alle data die we terugkrijgen van AI ingeladen wordt in de chatbot op de pagina. Tot nu toe hebben wij dit: 
 
+
+
 ```js
 document.querySelectorAll('form.suggested-form, form.search-form').forEach(form => {
     form.addEventListener('submit', function(event) {
@@ -118,6 +120,4 @@ Deze code doet het volgende:
 - Voert een zoekopdracht uit met de query.
 - Voegt het antwoord van de zoekopdracht toe aan de conversatie.
 - Logt het antwoord en stuurt de bijgewerkte conversatie terug naar de client.
-
-# Resultaten
 
