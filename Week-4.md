@@ -90,3 +90,31 @@ De code doet het volgende:
 - Verwerkt serverrespons: vervangt chatbubbels en verwijdert tijdelijke elementen.
 - Verbergt het suggested-form formulier.
 
+```js
+app.post('/search', async function(req, res) {  
+  let conversation = req.body.bubbles;
+  const message = {
+    content: req.body.query,
+    class: 'right'
+  };
+  conversation.push(message);
+
+  const chatResult = await searchTypesense(message.content);
+  
+  const answerMessage = {
+    content: chatResult.conversation.answer,
+    class: 'left'
+  };
+  conversation.push(answerMessage);
+  
+  console.log(chatResult.conversation.answer);
+  res.json({messages: conversation, results: 'test'});
+});
+```
+
+Deze code doet het volgende:
+- Verzamelt de huidige chatbubbels en de nieuwe query uit de request body.
+- Voegt de query toe aan de conversatie als een nieuw bericht.
+- Voert een zoekopdracht uit met de query.
+- Voegt het antwoord van de zoekopdracht toe aan de conversatie.
+- Logt het antwoord en stuurt de bijgewerkte conversatie terug naar de client.
