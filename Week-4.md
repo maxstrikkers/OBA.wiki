@@ -123,3 +123,8 @@ Deze code doet het volgende:
 - Voegt het antwoord van de zoekopdracht toe aan de conversatie.
 - Logt het antwoord en stuurt de bijgewerkte conversatie terug naar de client.
 
+# Resultaten
+Als je voor het eerst op de pagina komt dan heb je nog geen resultaten dus er staat een empty state tekst op de pagina. Ook hebben wij dat als de gebruiker iets intypt en hij moet wachten, komt er een animatie op de boeken placeholders. 
+
+<img src="./media/result-2.png" width="700px" alt="Result 2">
+<img src="./media/result-3.png" width="700px" alt="Result 3">
