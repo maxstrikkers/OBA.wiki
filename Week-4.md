@@ -128,3 +128,20 @@ Als je voor het eerst op de pagina komt dan heb je nog geen resultaten dus er st
 
 <img src="./media/result-2.png" width="700px" alt="Result 2">
 <img src="./media/result-3.png" width="700px" alt="Result 3">
+
+# 4e meeting
+Met de meeting deze week hadden wij het over hoe wij de prompt voor de AI beter kunnen maken. Marc zijn collega vertelde dat meerdere AI's met kleine taakjes beter is dan 1 AI met prompts. 
+
+Marc heeft ons een nieuwe model ID gegeven waarbij onze AI beter is met andere instellingen dan de vorige. 
+
+Verder hebben we met elkaar gepraat over het design waarbij Stef conclussies had verteld uit een User test zoals:
+
+- Gebruikers willen een uitgeklapte Filter menu
+- Search bar moet boven
+- Nieuwe chat knop is niet duidelijk genoeg. 
+
+We hadden ook andere designs laten zien voor een detail page. Nu hebben wij nieuwe designs gemaakt om mee verder te gaan.
+
+Vaan het gesprek zijn er notities gemaakt. 
+
+# Images
