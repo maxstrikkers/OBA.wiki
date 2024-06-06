@@ -142,6 +142,38 @@ Verder hebben we met elkaar gepraat over het design waarbij Stef conclussies had
 
 We hadden ook andere designs laten zien voor een detail page. Nu hebben wij nieuwe designs gemaakt om mee verder te gaan.
 
-Vaan het gesprek zijn er [notities](https://github.com/maxstrikkers/OBA/wiki/06%E2%80%906%E2%80%9024) gemaakt. 
+Van het gesprek zijn er [notities](https://github.com/maxstrikkers/OBA/wiki/06%E2%80%906%E2%80%9024) gemaakt. 
 
 # Images
+Hier is de samenvatting met de toevoeging over de weergave op de website:
+
+- **Gegevens ophalen via Typesense:**
+  - Voorbeeld van opgehaalde data:
+    ```javascript
+    {
+      document: {
+        auteur: 'Bernd Badegruber & Johann Pucher-Pacher',
+        beschrijving: 'Didactische handleiding voor leerkrachten in het basisonderwijs.',
+        ppn: '304167746',
+        titel: "Let's play with English"
+      }
+    }
+    ```
+
+- **Functie om boekcovers op te halen:**
+  - Functie: `addCoverImageToDocuments`
+
+- **Werking van de functie:**
+  - **Fetch Promises:**
+    - Voor elk boek wordt een verzoek gestuurd om de coverafbeelding op te halen via de PPN.
+  - **Response Handling:**
+    - URL van de cover wordt toegevoegd aan het document.
+    - Fouten worden gelogd in de console.
+  - **Wachten op voltooiing:**
+    - Alle `fetch` verzoeken worden afgehandeld met `Promise.all`.
+  - **Resultaat teruggeven:**
+    - Zoekresultaten worden teruggegeven met toegevoegde cover URL's.
+
+- **Weergave op de website:**
+  - Cover URL's worden toegevoegd als een link onder de titel van elk boek.
+  - Hierdoor kunnen gebruikers de covers van de boeken zien terwijl ze door de zoekresultaten bladeren.
