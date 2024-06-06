@@ -142,6 +142,6 @@ Verder hebben we met elkaar gepraat over het design waarbij Stef conclussies had
 
 We hadden ook andere designs laten zien voor een detail page. Nu hebben wij nieuwe designs gemaakt om mee verder te gaan.
 
-Vaan het gesprek zijn er notities gemaakt. 
+Vaan het gesprek zijn er [notities](https://github.com/maxstrikkers/OBA/wiki/06%E2%80%906%E2%80%9024) gemaakt. 
 
 # Images
