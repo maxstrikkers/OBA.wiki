@@ -155,21 +155,12 @@ Van het gesprek zijn er [notities](https://github.com/maxstrikkers/OBA/wiki/06%E
       }
     }
 ```
-Zo werkt
-- **Functie om boekcovers op te halen:**
-  - Functie: `addCoverImageToDocuments`
+Deze code doet het volgende:
 
-- **Werking van de functie:**
-  - **Fetch Promises:**
-    - Voor elk boek wordt een verzoek gestuurd om de coverafbeelding op te halen via de PPN.
-  - **Response Handling:**
-    - URL van de cover wordt toegevoegd aan het document.
-    - Fouten worden gelogd in de console.
-  - **Wachten op voltooiing:**
-    - Alle `fetch` verzoeken worden afgehandeld met `Promise.all`.
-  - **Resultaat teruggeven:**
-    - Zoekresultaten worden teruggegeven met toegevoegde cover URL's.
-
-- **Weergave op de website:**
-  - Cover URL's worden toegevoegd als een link onder de titel van elk boek.
-  - Hierdoor kunnen gebruikers de covers van de boeken zien terwijl ze door de zoekresultaten bladeren.
+- Voor elk boek wordt een verzoek gestuurd om de coverafbeelding op te halen via de PPN.
+- URL van de cover wordt toegevoegd aan het document.
+- Fouten worden gelogd in de console.
+- Alle `fetch` verzoeken worden afgehandeld met `Promise.all`.
+- Zoekresultaten worden teruggegeven met toegevoegde cover URL's.
+- Cover URL's worden toegevoegd als een link onder de titel van elk boek.
+- Hierdoor kunnen gebruikers de covers van de boeken zien terwijl ze door de zoekresultaten bladeren.
