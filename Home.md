@@ -13,3 +13,5 @@ Om te zien wie wat doet, hebben wij een [Trello](https://trello.com/b/wH97QJ5V/o
 * [Week 2](https://github.com/maxstrikkers/OBA/wiki/Week-2)
 * [Week 3](https://github.com/maxstrikkers/OBA/wiki/Week-3)
 * [Week 4](https://github.com/maxstrikkers/OBA/wiki/Week-4)
+
+* [Design rationale](https://github.com/maxstrikkers/OBA/wiki/Design-rationale)
