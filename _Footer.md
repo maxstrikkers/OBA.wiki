@@ -1,1 +1,1 @@
-Product bio for OBA | Web design & Devleopment |
+Product bio for OBA | Web design & Development |
