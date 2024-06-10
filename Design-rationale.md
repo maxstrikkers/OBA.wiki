@@ -30,7 +30,9 @@ Met de opdrachtgever hebben we een aantal randvoorwaarden afgesproken:
 - Wekelijks de voortgang bespreken met de opdrachtgever
 
 # Probleemdefinitie
+De huidige zoekfunctie van de OBA voldoet niet aan de behoeften van alle gebruikers, met name degenen met beperkte digitale vaardigheden en verouderde apparaten. Er is een dringende behoefte aan een verbeterde zoekmachine die gebruiksvriendelijk, toegankelijk en in staat is om natuurlijke taalopdrachten te verwerken, met daarbij filter- en sorteermogelijkheden. 
 
 # Oplossing
+Wij hebben een nieuwe zoekfunctie ontwikkeld die het mogelijk maakt om zowel via een natuurlijke taalchat als met klassieke filteropties naar boeken, cd’s en andere materialen te zoeken. Aan de linkerzijde van de interface bevindt zich een chatvenster waarin gebruikers in gewone taal hun zoekopdrachten kunnen invoeren. De zoekmachine begrijpt deze opdrachten en geeft relevante resultaten terug. Aan de rechterzijde kunnen gebruikers op traditionele wijze filteren en sorteren om hun zoekresultaten verder te verfijnen en precies te vinden wat ze nodig hebben. 
 
 # Uitleg code
