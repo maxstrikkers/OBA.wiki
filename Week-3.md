@@ -9,7 +9,7 @@ Voor mobiel hadden we twee versies. In de eerste versie zijn de chat en de zoekr
 
 Deze designs hadden wij via de mail gestuurd en kregen wij feedback met: 
 
-Dank voor jullie werk! Het ziet er al heel goed vormgegeven uit. Nog wel de volgende kanttekening: ik vind de functies nu nog heel gescheiden in de designkeuzes er is een 'vlak' chat en een 'vlak' resultaten. Hoe kunnen jullie die laten versmelten? En hoe laat je de resultaten dan ook een rol spelen in de beleving van de pagina? Dit design werkt en is klassiek in de basis, maar probeer nog dat out of the box, naar die integratie tussen conversatie, filter en resultaat te krijgen. zie ook een van die gegenereerde voorbeelden van jullie waarbij er niet echt een chatbox is maar eerder losse fragmenten.
+Dank voor jullie werk! Het ziet er al heel goed vormgegeven uit. Nog wel de volgende kanttekening: ik vind de functies nu nog heel gescheiden in de designkeuzes, er is een 'vlak' chat en een 'vlak' resultaten. Hoe kunnen jullie die laten versmelten? En hoe laat je de resultaten dan ook een rol spelen in de beleving van de pagina? Dit design werkt en is klassiek in de basis, maar probeer nog dat out of the box, naar die integratie tussen conversatie, filter en resultaat te krijgen. Zie ook een van die gegenereerde voorbeelden van jullie waarbij er niet echt een chatbox is maar eerder losse fragmenten.
 
 Met de nieuwe feedback hadden we dit design opnieuw gestuurd:
 
