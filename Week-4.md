@@ -1,5 +1,5 @@
 # Testen
-Op de eerste dag hadden wij een gesprek met onze coach Tamara van waar staan wij en wat nu? We hebben de interface, het design is nog niet 100% akkoord. De vraag is nog: Gaan we apart filteren of gaan wij filteren via de chat bot? De opdrachtgever wilt dat wel, maar wij vinden dat niet een goede oplossing. Wat wij met Tamara hebben besproken is om een A/B test te doen met de gebruikers. Daarvoor hebben wij een [vragenlijst](https://github.com/maxstrikkers/OBA/wiki/User-test-vragenlijst) opgesteld voor het testen. Wij gaan nog kijken wanneer wij dit gaan doen. 
+Op de eerste dag hadden we een gesprek met onze coach, Tamara, om te bespreken waar we staan en wat onze volgende stappen zijn. Hoewel de interface klaar is, is het design nog niet 100% goedgekeurd. Een van de vragen waar we nog over moeten beslissen is of we apart gaan filteren of dat we het filteren via de chatbot laten verlopen. Hoewel de opdrachtgever dit graag wil, zijn wij van mening dat dit geen goede oplossing is. Tamara heeft voorgesteld om een A/B-test uit te voeren met de gebruikers om te zien welke aanpak het beste werkt. Hiervoor hebben we een vragenlijst opgesteld voor het testen, die te vinden is via deze [link](https://github.com/maxstrikkers/OBA/wiki/User-test-vragenlijst). We moeten nog beslissen wanneer we deze test gaan uitvoeren.
 
 # Werkende zoekfunctie
 We hebben er voor gezorgd dat alle data die we terugkrijgen van AI ingeladen wordt in de chatbot op de pagina. Tot nu toe hebben wij dit: 
@@ -124,17 +124,17 @@ Deze code doet het volgende:
 - Logt het antwoord en stuurt de bijgewerkte conversatie terug naar de client.
 
 # Resultaten
-Als je voor het eerst op de pagina komt dan heb je nog geen resultaten dus er staat een empty state tekst op de pagina. Ook hebben wij dat als de gebruiker iets intypt en hij moet wachten, komt er een animatie op de boeken placeholders. 
+Als je voor het eerst op de pagina komt, zijn er nog geen resultaten beschikbaar. Daarom hebben we een leegstaatstekst toegevoegd aan de pagina. Ook hebben we een animatie toegevoegd aan de boekenplaceholders voor het geval de gebruiker iets typt en moet wachten op de resultaten.
 
 <img src="./media/result-2.png" width="700px" alt="Result 2">
 <img src="./media/result-3.png" width="700px" alt="Result 3">
 
 # 4e meeting
-Met de meeting deze week hadden wij het over hoe wij de prompt voor de AI beter kunnen maken. Marc zijn collega vertelde dat meerdere AI's met kleine taakjes beter is dan 1 AI met prompts. 
+Tijdens de meeting deze week bespraken we hoe we de prompt voor de AI kunnen verbeteren. Een collega van Marc gaf aan dat het beter is om meerdere AI's met specifieke taken te gebruiken dan één AI met prompts.
 
-Marc heeft ons een nieuwe model ID gegeven waarbij onze AI beter is met andere instellingen dan de vorige. 
+Marc heeft ons een nieuwe model-ID gegeven waarmee onze AI beter presteert en andere instellingen heeft dan het vorige model.
 
-Verder hebben we met elkaar gepraat over het design waarbij Stef conclussies had verteld uit een User test zoals:
+Verder hebben we het gehad over het design, waarbij Stef conclusies deelde uit een gebruikerstest, zoals:
 
 - Gebruikers willen een uitgeklapte Filter menu
 - Search bar moet boven
@@ -145,11 +145,7 @@ We hadden ook andere designs laten zien voor een detail page. Nu hebben wij nieu
 Van het gesprek zijn er [notities](https://github.com/maxstrikkers/OBA/wiki/06%E2%80%906%E2%80%9024) gemaakt. 
 
 # Images
-Hier is de samenvatting met de toevoeging over de weergave op de website:
-
-- **Gegevens ophalen via Typesense:**
-  - Voorbeeld van opgehaalde data:
-    ```javascript
+```javascript
     {
       document: {
         auteur: 'Bernd Badegruber & Johann Pucher-Pacher',
@@ -158,8 +154,8 @@ Hier is de samenvatting met de toevoeging over de weergave op de website:
         titel: "Let's play with English"
       }
     }
-    ```
-
+```
+Zo werkt
 - **Functie om boekcovers op te halen:**
   - Functie: `addCoverImageToDocuments`
 
