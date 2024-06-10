@@ -20,6 +20,7 @@ Een omgeving waarin mensen zelfstandig in natuurlijke taal opdrachten kunnen gev
 
 # Randvoorwaarden
 Met de opdrachtgever hebben we een aantal randvoorwaarden afgesproken:
+
 - Er moet een functionele chatbot komen die met behulp van AI iets kan vinden binnen de OBA
 - Het moet mogelijk zijn om te filteren en te sorteren
 - Gebruik maken van TypeSense en de OBA API
