@@ -220,7 +220,7 @@ Ik heb in de CSS file een nieuwe file aangemaakt: breakpoints waarbij ik alles d
 ### Toegankelijkheid
 Ook ben ik bezig geweest met het toevoegen van toegankelijkheid. Ik heb titels toegevoegd bij alle sections. Titels die niet moeten worden laten zien heb ik een visually-hidden class gegeven. Ook zijn er op alle buttons en nodige plaatjes aria-labels toegevoegd. Je kan het prototype gebruiken met tab. 
 
-<img src="./media/toegankelijkheid.png" width="300px" alt="Toegankelijkheid">
+<img src="./media/toegankelijkheid.png" width="700px" alt="Toegankelijkheid">
 
 ### 5e meeting
 Op woensdag zouden wij een 5e meeting hebben maar dat ging niet door. Dat wordt verplaatst naar vrijdag. Mark had feedback gegeven van de live omgeving op [OnRender](https://oba-8foi.onrender.com/):
