@@ -10,6 +10,8 @@ Toen we aankwamen op de OBA werden we naar boven gebracht waar we met de opdrach
 
 Een omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan de zoekmachine. Relevante data wordt dan teruggegeven aan de gebruiker. Dit kan door middel van conversatie en klassiek filteren. Het is belangrijk dat het zoeken zowel met AI als met filteren kan. Tip: Sta niet stil bij alleen het zoeken; het moet een hele beleving zijn. Dat is ook belangrijk.
 
+## Designen
+
 Hierna zijn we vrijwel meteen begonnen met designen. We zijn begonnen met een aantal schetsen maken waar iedereen zijn eigen ideeën kon laten zien. hieronder zie je mijn schetsen:
 
 <img src="./media/eersteSchetsen.jpg" width="500px" alt="Schets">
