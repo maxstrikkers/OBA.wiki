@@ -14,11 +14,9 @@ Een omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven
 
 Hierna zijn we vrijwel meteen begonnen met designen. We zijn begonnen met een aantal schetsen maken waar iedereen zijn eigen ideeën kon laten zien. hieronder zie je mijn schetsen:
 
-<img src="./media/eersteSchetsen.jpg" width="500px" alt="Schets">
-
 <img src="./media/eersteSchetsen2.jpg" width="500px" alt="Schets">
 
-Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma.
+Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma. Dit is mijn lo-fi Design uitgewerkt:
 
 <img src="./media/eersteSchetsen.jpg" width="500px" alt="Schets">
 
