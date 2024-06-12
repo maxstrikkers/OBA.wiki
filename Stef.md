@@ -37,8 +37,8 @@ We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen a
 In week 1 was de planning nog een beetje aanvoelen aangezien het project net was begonnen en we nog even de goeie manier moesten vinden om te beginnen. Dus hebben we vooral samen het design gemaakt.
 
 </details>
-
-## Week 2
+<details>
+<summary>Week 2</summary>
 
 ### Intro 
 In het begin van week 2 zijn we verder gegaan met het designen. Omdat deze week de eerste product meeting was met onze opdrachtgever hebben we hier een code prototype gebouwd voor hem. We begonnen met het bepalen van wat coding standards en zijn toen samen op het grote scherm gaan coderen. Hier kwam een leuk prototype uit en het was beter dan we verwacht hadden in 3 dagen.
@@ -66,7 +66,9 @@ Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 * Maandag | prototype / design doorsturen
 * Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
 
-## Week 3
+</details>
+<details>
+<summary>Week 3</summary>
 
 
 
