@@ -8,7 +8,7 @@ Dit project begon met een vragenlijst opstellen voor de opdrachtgeven. (Zie [vra
 
 Toen we aankwamen op de OBA werden we naar boven gebracht waar we met de opdrachtgever hebben gepraat over dit project. Hier kregen we ook een kleine uitleg over de API's en over ChatGPT. Het schema waar we uit kwamen voor de gesprekken was elke week op een woensdagmiddag rond 1 uur.
 
-### Onze opdracht is samengevat:
+### Onze opdracht
 
 Een omgeving waar mensen zelfstandig in natuurlijke taal opdrachten kunnen geven aan de zoekmachine. Relevante data wordt dan teruggegeven aan de gebruiker. Dit kan door middel van conversatie en klassiek filteren. Het is belangrijk dat het zoeken zowel met AI als met filteren kan. Tip: Sta niet stil bij alleen het zoeken; het moet een hele beleving zijn. Dat is ook belangrijk.
 
@@ -31,6 +31,10 @@ We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen a
 
 <img src="./media/v2-1.png" width="500px" alt="V1">
 <img src="./media/v2-2.png" width="500px" alt="V1">
+
+### Planning
+
+In week 1 was de planning nog een beetje aanvoelen aangezien het project net was begonnen en we nog even de goeie manier moesten vinden om te beginnen. Dus hebben we vooral samen het design gemaakt.
 
 ## Week 2
 
