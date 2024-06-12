@@ -35,6 +35,7 @@ We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen a
 In week 1 was de planning nog een beetje aanvoelen aangezien het project net was begonnen en we nog even de goeie manier moesten vinden om te beginnen. Dus hebben we vooral samen het design gemaakt.
 
 
+
 ## Week 2
 
 ### Intro 
