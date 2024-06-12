@@ -20,7 +20,7 @@ Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma
 
 <img src="./media/eersteSchetsen.jpg" width="500px" alt="Schets">
 
-<img src="./media/eersteSchetsen2.jpg" width="500px" alt="Schets">
+
 
 
 Op de eerste dag hebben wij een vragenlijst opgesteld voor de opdrachtgever. Zie [vragenlijst](https://github.com/maxstrikkers/OBA/wiki/Vragenlijst). We hadden met de opdrachtgever (Mark Vos) afgesproken om op 14-5-24 te ontmoeten in het OBA-gebouw vlak bij het station.
