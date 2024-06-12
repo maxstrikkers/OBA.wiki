@@ -22,21 +22,14 @@ Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma
 <img src="./media/v1-1.png" width="500px" alt="V1">
 
 
-
-
-Het idee is nu dat we deze week gaan werken aan het verder uitwerken van de schetsen. Volgende week willen we een aantal net uitgewerkte concepten in Figma aan Mark laten zien, zodat we samen kunnen bekijken wat zou werken en wat niet.
-
-# Design
-Van de schetsen zijn we begonnen met het maken van een wireframe. We hebben hiervoor twee versies gemaakt.
-
 ## Versie 1
-De eerste is een split scherm met de chat en resultaten apart. 2e is dat de chat is als een pop-up.
+Bij de eerste versie is er een splitsing van het scherm, waarbij de chat en de resultaten apart worden weergegeven. Bij de tweede optie verschijnt de chat als een pop-up.
 
 <img src="./media/v1-1.png" width="500px" alt="V1">
 <img src="./media/v1-2.png" width="500px" alt="V1">
 
 ## Versie 2
-We hebben verder nagedacht over de ideeën en kwamen op het idee om een robot toe te voegen aan het design. De robot moet de gebruiker helpen door een meer persoonlijke interactie aan te bieden. We hebben zowel een desktop- als een mobiele versie van dit design gemaakt.
+We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen aan het ontwerp. Deze robot moet de gebruiker helpen door een meer persoonlijke interactie te bieden. We hebben zowel een desktop- als een mobiele versie van dit ontwerp gemaakt.
 
 <img src="./media/v2-1.png" width="500px" alt="V1">
 <img src="./media/v2-2.png" width="500px" alt="V1">
