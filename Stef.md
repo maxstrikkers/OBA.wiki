@@ -16,17 +16,13 @@ Hierna zijn we vrijwel meteen begonnen met designen. We zijn begonnen met een aa
 
 <img src="./media/eersteSchetsen2.jpg" width="500px" alt="Schets">
 
-Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma. Dit is mijn* lo-fi Design uitgewerkt:
-* (we hebben allemaal samen wat meegeholpen met elk design)
-
-<img src="./media/v1-1.png" width="500px" alt="V1">
-
-
 ## Versie 1
-Bij de eerste versie is er een splitsing van het scherm, waarbij de chat en de resultaten apart worden weergegeven. Bij de tweede optie verschijnt de chat als een pop-up.
+Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma. Dit is mijn* lo-fi Design uitgewerkt:
+*(we hebben allemaal samen wat meegeholpen met elk design)
 
 <img src="./media/v1-1.png" width="500px" alt="V1">
-<img src="./media/v1-2.png" width="500px" alt="V1">
+
+
 
 ## Versie 2
 We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen aan het ontwerp. Deze robot moet de gebruiker helpen door een meer persoonlijke interactie te bieden. We hebben zowel een desktop- als een mobiele versie van dit ontwerp gemaakt.
