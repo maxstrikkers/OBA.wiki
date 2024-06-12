@@ -1,7 +1,8 @@
 # Product Biografie Stef Keuken
 
 
-## <details> <summary> Week 1</summary>
+<details> 
+## <summary> Week 1</summary>
 
 ### Intro
 
