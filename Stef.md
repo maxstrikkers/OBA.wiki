@@ -16,9 +16,10 @@ Hierna zijn we vrijwel meteen begonnen met designen. We zijn begonnen met een aa
 
 <img src="./media/eersteSchetsen2.jpg" width="500px" alt="Schets">
 
-Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma. Dit is mijn lo-fi Design uitgewerkt:
+Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma. Dit is mijn* lo-fi Design uitgewerkt:
+* (we hebben allemaal samen wat meegeholpen met elk design)
 
-<img src="./media/eersteSchetsen.jpg" width="500px" alt="Schets">
+<img src="./media/v1-1.png" width="500px" alt="V1">
 
 
 
