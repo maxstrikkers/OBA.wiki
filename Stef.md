@@ -2,7 +2,7 @@
 
 
 <details> 
-<summary> Week 1</summary>
+<summary> **Week 1**</summary>
 
 ### Intro
 
