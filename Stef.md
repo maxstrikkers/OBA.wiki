@@ -1,6 +1,8 @@
 # Product Biografie Stef Keuken
 
-## Week 1
+
+<details> 
+<summary>Week 1</summary>
 
 ### Intro
 
@@ -24,18 +26,74 @@ Wanneer deze schetsen klaar waren zijn we begonnen met het lo-fi design op figma
 
 <img src="./media/v1-1.png" width="500px" alt="V1">
 
-
-
 ### Versie 2
 We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen aan het ontwerp. Deze robot moet de gebruiker helpen door een meer persoonlijke interactie te bieden. We hebben zowel een desktop- als een mobiele versie van dit ontwerp gemaakt.
 
 <img src="./media/v2-1.png" width="500px" alt="V1">
 <img src="./media/v2-2.png" width="500px" alt="V1">
 
-### Planning
+### Planning Week 2
 
 In week 1 was de planning nog een beetje aanvoelen aangezien het project net was begonnen en we nog even de goeie manier moesten vinden om te beginnen. Dus hebben we vooral samen het design gemaakt.
 
-## Week 2
+</details>
+<details>
+<summary>Week 2</summary>
 
-### Intro
+### Intro 
+In het begin van week 2 zijn we verder gegaan met het designen. Omdat deze week de eerste product meeting was met onze opdrachtgever hebben we hier een code prototype gebouwd voor hem. We begonnen met het bepalen van wat coding standards en zijn toen samen op het grote scherm gaan coderen. Hier kwam een leuk prototype uit en het was beter dan we verwacht hadden in 3 dagen.
+
+Dit was het prototype in code wat we aan onze opdrachtgever hebben laten zien:
+
+<img src="./media/code-2.png" width="700px" alt="Code 2">
+
+
+### 1e product meeting
+Elke woensdag hebben we een meeting met de opdrachtgever. Deze week bespraken we de vragenlijst en ons prototype. Daaruit kwamen een aantal punten:
+* de chat moet blijven bestaan wanneer je de pagina ververst. 
+* Het design moest aangepast worden omdat het niet een geheel voelde.
+* De robot leidt teveel af.
+
+Mark had ook een schets gemaakt van hoe de AI en de data te werk gaan:
+
+<img src="./media/mark-1.jpg" width="700px" alt="Mark 1">
+
+Het hele gesprek is uitgetypt en te vinden [op deze link](https://github.com/maxstrikkers/OBA/wiki/22%E2%80%905%E2%80%9024).
+
+Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
+
+### Planning Week 3
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+
+</details>
+<details>
+<summary>Week 3</summary>
+
+### Planning Week 4
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+</details>
+
+<details>
+<summary>Week 4</summary>
+
+### Planning Week 5
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+### Planning Week 6
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+</details>
+
+<details>
+<summary>Week 6</summary>
+
+
+</details>
+
