@@ -53,7 +53,7 @@ function showTypingBubble() {
 }
 
 ```
-Uitleg van de code:
+### Uitleg van de code:
 
 Deze functie creëert een typende indicatie (typing bubble) die verschijnt wanneer de chatbot aan het typen is en verwijdert deze na een korte tijd.
 
@@ -62,3 +62,50 @@ Deze functie creëert een typende indicatie (typing bubble) die verschijnt wanne
 **SVG Animatie:** De typende indicatie bevat een SVG-animatie die drie bewegende stippen toont om aan te geven dat de chatbot aan het typen is.
 **Append Typing Bubble:** De typende indicatie wordt toegevoegd aan het hoofdchatvenster.
 **Timeout:** Na 1,5 seconde wordt de typende indicatie verwijderd en worden de zoekbalk en de knoppen weer geactiveerd. Als de chat is gewist, wordt de typende indicatie niet opnieuw toegevoegd.
+
+Deze aanpak zorgt voor een gebruiksvriendelijke ervaring door de gebruiker te laten weten dat de chatbot aan het verwerken is.
+
+Daarnaast heb ik een functie toegevoegd om welkomsberichten weer te geven wanneer de chatbot wordt geopend:
+```
+// Functie om welkomsberichten weer te geven
+function showWelcomeMessage() {
+    let delay = 0;
+    const welcomeMessages = [
+        'Welkom bij de zoekassistent van de OBA. Begin door uw zoekopdracht onderaan het scherm te typen.',
+        // 'Tip: Je kunt ook boven in een knop aanklikken!'
+    ];
+
+    welcomeMessages.forEach(message => {
+        const timeout = setTimeout(() => {
+            if (chatCleared) {
+                chatCleared = false;
+                return;
+            }
+            const typingBubble = showTypingBubble();
+            const innerTimeout = setTimeout(() => {
+                if (chatCleared) {
+                    chatCleared = false;
+                    return;
+                }
+                const bubble = createBubble(message, 'left');
+                document.getElementById('chatbot-main').appendChild(bubble);
+            }, 1500);
+            timeouts.push(innerTimeout); // Voeg de inner timeout toe aan de array
+        }, delay);
+        timeouts.push(timeout); // Voeg de timeout toe aan de array
+        delay += 2000;
+    });
+}
+
+```
+### Uitleg van de code:
+
+Deze functie zorgt ervoor dat de chatbot een reeks welkomsberichten weergeeft wanneer deze wordt geopend.
+
+**showWelcomeMessage:** Deze functie toont welkomsberichten met een bepaalde vertraging.
+**Initial Delay:** De vertraging tussen de berichten wordt ingesteld met een initiële waarde van 0.
+**Array van Berichten:** Een array van welkomsberichten wordt gedefinieerd.
+**Timeout voor Typing Bubble:** Voor elk bericht wordt een timeout ingesteld om eerst een typende indicatie te tonen.
+**Create Bubble:** Na de typende indicatie wordt het daadwerkelijke bericht als een chatbubbel weergegeven.
+**Timeout Array:** Alle timeouts worden toegevoegd aan een array, zodat ze later kunnen worden beheerd.
+Deze functie verbetert de gebruikerservaring door de gebruiker te verwelkomen en duidelijk te maken hoe de chatbot gebruikt kan worden.
