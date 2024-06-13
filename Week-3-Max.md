@@ -103,9 +103,16 @@ function showWelcomeMessage() {
 Deze functie zorgt ervoor dat de chatbot een reeks welkomsberichten weergeeft wanneer deze wordt geopend.
 
 **showWelcomeMessage:** Deze functie toont welkomsberichten met een bepaalde vertraging.
+
 **Initial Delay:** De vertraging tussen de berichten wordt ingesteld met een initiële waarde van 0.
+
 **Array van Berichten:** Een array van welkomsberichten wordt gedefinieerd.
+
 **Timeout voor Typing Bubble:** Voor elk bericht wordt een timeout ingesteld om eerst een typende indicatie te tonen.
+
 **Create Bubble:** Na de typende indicatie wordt het daadwerkelijke bericht als een chatbubbel weergegeven.
+
 **Timeout Array:** Alle timeouts worden toegevoegd aan een array, zodat ze later kunnen worden beheerd.
+
+
 Deze functie verbetert de gebruikerservaring door de gebruiker te verwelkomen en duidelijk te maken hoe de chatbot gebruikt kan worden.
