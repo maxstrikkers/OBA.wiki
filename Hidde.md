@@ -35,7 +35,7 @@ Ook kwamen we op het idee om een character toe te voegen zodat de gebruiker het 
 <summary>Week 2</summary>
 In week 2 hebben we samen gewerkt aan een begin van de code. Doordat we dit samen op een groot scherm deden hadden we allemaal heel duidelijk hoe de structuur was van ons project. We maken bijvoorbeeld gebruik van camelCase. Ook hebben we gekozen om te werken met liquid met partials en voor elke partial een aparte css file.
 
-img src="./media/code-1.png" width="200px" alt="Code 1">
+<img src="./media/code-1.png" width="200px" alt="Code 1">
 
 Voor het gesprek op woensdag hadden we al een deel gebouwd:
 
