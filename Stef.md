@@ -1,5 +1,6 @@
 # Product Biografie Stef Keuken
 
+Mijn deel in dit project was een beetje een all rounder. Ik deed vanalles en hielp iedereen een beetje bij hun taken. Van Designen naar code schrijven tot user testing.
 
 <details> 
 <summary>Week 1</summary>
