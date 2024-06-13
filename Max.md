@@ -40,7 +40,9 @@ Bij het verder ontwikkelen van onze ideeën, hebben we besloten een robot aan he
 # Week 2
 ## Statische HTML
 
-We zijn begonnen met het bouwen van het ontwerp. We hebben eerst afspraken gemaakt over de structuur van onze code. Zo hebben we bijvoorbeeld besloten om onze titels in camelCase te schrijven. Daarnaast hebben we ervoor gekozen om voor elke partial een apart CSS-bestand te maken om het geheel overzichtelijk te houden.
+We zijn begonnen door met het team samen te bepalen hoe wij onze HTML en CSS zouden indelen. We hebben ervoor gekozen om de titels in camelCase te schrijven en om elk item, zoals de chatbot, resultaten en header, in een apart component te plaatsen. Ook hebben we een apart CSS-bestand voor elke partial gemaakt om de code zo overzichtelijk mogelijk te houden.
+
+Na het opstellen van deze structuur zijn we begonnen met het opzetten van de Node.js-omgeving. We hebben de benodigde packages geïnstalleerd, waaronder Express voor het opzetten van de server en EJS als template engine voor het genereren van HTML. Vervolgens hebben we de routes gedefinieerd om de verschillende componenten van de website te bedienen.
 
 <img width="312" alt="code-1" src="https://github.com/maxstrikkers/OBA/assets/91324635/f5df3327-8fd1-4491-91c1-c336fef85ed6">
 
