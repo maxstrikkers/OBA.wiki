@@ -78,19 +78,28 @@ Aan het einde van het gesprek hebben we een to-do lijstje gemaakt voor de komend
 <details>
 <summary>Week 3</summary>
 Aan het eind van week 2 hebben we samen gewerkt aan een nieuw design en die is op maandag afgemaakt en verstuurd. Hier hebben we de chat en de resultaten naast elkaar gezet zodat de chat altijd in beeld kan zijn.
+
 <p align="center">
 <img src="./media/v3-1.png" width="700px" alt="V 3">
 </p>
 
 Voor mobiel wisten we het nog niet helemaal zeker dus hebben we twee versies uitgewerkt. Bij de een kan je de chat weghalen en omhoog halen met een knop. De ander heeft de resultaten onder de chat.
+
 <p align="center">
 <img src="./media/v3-2.png" width="700px" alt="V 3">
 </p>
 
 Daar kregen we deze feedback op:
 
+Dank voor jullie werk! Het ziet er al heel goed vormgegeven uit. Nog wel de volgende kanttekening: ik vind de functies nu nog heel gescheiden in de designkeuzes, er is een 'vlak' chat en een 'vlak' resultaten. Hoe kunnen jullie die laten versmelten? En hoe laat je de resultaten dan ook een rol spelen in de beleving van de pagina? Dit design werkt en is klassiek in de basis, maar probeer nog dat out of the box, naar die integratie tussen conversatie, filter en resultaat te krijgen. Zie ook een van die gegenereerde voorbeelden van jullie waarbij er niet echt een chatbox is maar eerder losse fragmenten.
 
+Toen hebben we dit ontwerp gemaakt:
 
+<p align="center">
+<img src="./media/v4-1.png" width="700px" alt="V 4">
+</p>
+
+Hier is het zoeken boven gezet.
 </details>
 
 
