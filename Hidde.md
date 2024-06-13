@@ -47,7 +47,7 @@ In week 2 hebben we samen gewerkt aan een begin van de code. Doordat we dit same
 Voor het gesprek op woensdag hadden we al een deel gebouwd:
 
 <p align="center">
-<img src="./media/code-2.png" height="700px" display="block" alt="Code 2">
+<img src="./media/code-2.png" width="500px" alt="Code 2">
 </p>
 
 
