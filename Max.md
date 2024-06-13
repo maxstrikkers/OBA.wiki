@@ -22,14 +22,16 @@ We hebben afgesproken om deze week verder te werken aan de uitwerking van deze s
 ## Ontwerp
 
 Op basis van de schetsen zijn we begonnen met het maken van wireframes. Twee verschillende versies zijn ontwikkeld.
-![v1-1](https://github.com/maxstrikkers/OBA/assets/91324635/718e3f52-9c11-4f81-bb54-679f17a33f44)
-![v1-1](https://github.com/maxstrikkers/OBA/assets/91324635/2cb65c94-417e-4b3a-b9e0-b7bac2520874)
-
 
 ## Versie 1:
 
 De eerste versie heeft een gesplitst scherm waarbij de chat en de zoekresultaten apart worden weergegeven. De tweede versie heeft de chat als een pop-up venster.
+![v1-1](https://github.com/maxstrikkers/OBA/assets/91324635/718e3f52-9c11-4f81-bb54-679f17a33f44)
+![v1-1](https://github.com/maxstrikkers/OBA/assets/91324635/2cb65c94-417e-4b3a-b9e0-b7bac2520874)
 
 Versie 2:
 
 Bij het verder ontwikkelen van onze ideeën, hebben we besloten een robot aan het design toe te voegen. Deze robot is bedoeld om de gebruiker een persoonlijkere interactie te bieden. We hebben zowel een desktop- als een mobiele versie van dit ontwerp gemaakt.
+<img width="889" alt="v2-2" src="https://github.com/maxstrikkers/OBA/assets/91324635/654d3cb4-84b9-4205-8d6c-ab107b48aadb">
+<img width="535" alt="v2-1" src="https://github.com/maxstrikkers/OBA/assets/91324635/60d16c08-c1a5-4804-820c-f20c3081e0d5">
+<img width="535" alt="v2-1-1" src="https://github.com/maxstrikkers/OBA/assets/91324635/d52db532-327b-4200-860a-967dc6ad3e3f">
