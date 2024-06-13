@@ -117,6 +117,8 @@ In de vorige week en deze week begon Max met het bouwen van de chatbot om data m
 ### 3e meeting
 Met de opdrachtgever hebben we gesproken over het design. Hij vond de versie van maandag, die voor de tweede keer werd gestuurd, nog niet helemaal naar wens. Hij legde duidelijker uit wat hij wilde in het design. Op dat moment hadden we een apart filtermenu. Hij wil graag dat het filtermenu in de chat wordt getoond. Nu we dat duidelijk begrijpen, heeft Stef een design gemaakt voor de opdrachtgever, waarop we meteen feedback hebben ontvangen. Hij vond het design goed en gaan hierop verder.
 
+Wat wij als team irritant vinden aan de afgelopen weken is dat wij 3 verschillende designs hebben gemaakt, daarna gebouwd. Wij vinden dat we te lang bezig zijn met het design op deze manier. Eerste versie is niet goed, 2e versie is niet goed 3e versie is niet goed maar wat blijkt, het wordt het tweede design maar dan eventjes anders. Dan denk ik ook van bruh.
+
 <img src="./media/v5-1.png" width="700px" alt="V 5">
 
 **Type sense**
@@ -223,7 +225,9 @@ Ook ben ik bezig geweest met het toevoegen van toegankelijkheid. Ik heb titels t
 <img src="./media/toegankelijkheid.png" width="700px" alt="Toegankelijkheid">
 
 ### 5e meeting
-Op woensdag zouden wij een 5e meeting hebben maar dat ging niet door. Dat wordt verplaatst naar vrijdag. Mark had feedback gegeven van de live omgeving op [OnRender](https://oba-8foi.onrender.com/):
+Op woensdag zouden wij een 5e meeting hebben maar dat ging niet door. Dat wordt verplaatst naar vrijdag. Mark had feedback gegeven van de live omgeving op [OnRender](https://oba-8foi.onrender.com/).
+
+Deze feedback is feedback aan de code. Dit soort dingen bijvoorbeeld het loggen hebben wij de afgelopen weken helemaal niet gehoord en nu opeens komt hij hier mee. Dit zijn soort dingen wat goed was als we niet zo lang op het design hebben gezeten. 
 
 <img src="./media/feedback-1.png" width="700px" alt="Feedback 1">
 <img src="./media/feedback-2.png" width="700px" alt="Feedback 2">
@@ -231,3 +235,22 @@ Op woensdag zouden wij een 5e meeting hebben maar dat ging niet door. Dat wordt 
 Nu hebben wij een lijstje gemaakt van de dingen die wij gaan doen:
 
 <img src="./media/todo.jpeg" width="700px" alt="To do">
+
+### Leesniveau
+<img src="./media/filters.png" width="700px" alt="Filters">
+Max kwam met feedback: In het filteren hebben wij nu leesniveau's: A, B, C etc. Maar wat betekend dat nu eigenlijk? 
+
+Ik ging googlen om te kijken naar die vraag. Ik kwam er op uit dat het leesnivau's zijn op leeftijden:
+
+- A: Tot 9 jaar.
+- B: Van 9 tot 12 jaar.
+- C: Voor 12 jaar en ouder.
+- D: Voor 15 jaar en ouder.
+
+Maar onze filters hebben ook: Leeftijden met:
+
+- 12 +
+- 16 +
+- 18 +
+
+Al deze filters zijn filters die de opdrachtgever in het prototype wilt hebben. Wij als team gingen met elkaar sparren: Is dit nu niet dubbel? 
