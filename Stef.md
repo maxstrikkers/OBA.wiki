@@ -200,8 +200,8 @@ De planning aan het begin van week 4 was vooral het testen en coderen van de cha
 ## Intro
 Week 5 begon voor mij met het bouwen en verbeteren van de detail pagina en de filter.
 
-<img src="https://github.com/maxstrikkers/OBA/assets/91873549/96f90c92-997e-4ca5-abf0-1e482bcb187d" width="450px" alt="details1">
-<img src="https://github.com/maxstrikkers/OBA/assets/91873549/687e830b-c566-467e-b6aa-393db7468dcd" width="150px" alt="filter1">
+<img src="https://github.com/maxstrikkers/OBA/assets/91873549/96f90c92-997e-4ca5-abf0-1e482bcb187d" width="150px" alt="details1">
+<img src="https://github.com/maxstrikkers/OBA/assets/91873549/687e830b-c566-467e-b6aa-393db7468dcd" width="450px" alt="filter1">
 
 
 ## 5e Meeting
