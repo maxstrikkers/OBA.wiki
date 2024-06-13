@@ -75,7 +75,7 @@ Op maandag hebben we een nieuw ontwerp opgeleverd. Hierbij zijn de chat en de zo
 Voor mobiel hadden we twee versies. In de eerste versie zijn de chat en de zoekresultaten gescheiden, terwijl in de tweede versie de resultaten onder de chat staan.
 
 <img src="./media/v3-1.png" width="300px" alt="V 3">
-<img src="./media/v3-2.png" width="700px" alt="V 3">
+<img src="./media/v3-2.png" width="400px" alt="V 3">
 
 
 
