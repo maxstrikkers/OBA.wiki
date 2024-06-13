@@ -75,9 +75,7 @@ document.addEventListener("DOMContentLoaded", function() {
 ![code-2](https://github.com/maxstrikkers/OBA/assets/91324635/4c1412c1-32c0-4363-b2b4-751ea91b4993)
 
 ## Tweede Meeting
+Tijdens de tweede meeting met de opdrachtgever hebben wij besproken hoe het ophalen van de data eruit zou zien en vooral wat zijn visie was over het design van de chatbot. Hier bleek nog een hoop niet naar wens te zijn. Wij hadden bijvoorbeeld een bot bedacht, genaamd "Bieb Bot", die de gebruiker zou helpen met het zoeken naar boeken. Echter, Mark vond deze te afleidend en wilde toch dat het minder een chat zou worden, maar meer een zoekbalk en chat in één.
 
-Elke woensdag hebben we een vergadering met de opdrachtgever. Deze week hebben we de vragenlijst besproken. Hieruit bleek onder andere dat de chatfunctie moet blijven bestaan wanneer de pagina wordt ververst. Mark had ook een schets gemaakt van hoe de AI en de data zouden moeten functioneren.
-
-Bespreking Ontwerp en Code
-
-Na het beantwoorden van de vragen hebben we ons ontwerp en de code gepresenteerd. Ze vonden het ontwerp leuk, maar hadden vragen over de robot en of deze niet te veel zou afleiden. Daarnaast wilden ze weten hoe de AI zich zal gedragen; moet de AI vriendelijk zijn of juist sarcastisch? Dit is iets waar we verder naar moeten kijken. Het hele gesprek is uitgeschreven en te vinden via deze link.
+Ik ben zelf het meest bezig geweest met het opzetten van de Typesense-verbinding. Mark had een schets gemaakt van hoe de verbinding met Typesense eruit zou zien.
+![mark-1](https://github.com/maxstrikkers/OBA/assets/91324635/eec91c25-1ad2-48e5-9e8b-070cfd09d7e5)
