@@ -202,8 +202,6 @@ Week 5 begon voor mij met het bouwen en verbeteren van de detail pagina en de fi
 
 <img src="./media/details-1.png" width="450px" alt="details1">
 <img src="./media/filter-1.png" width="450px" alt="filter1">
-![details](https://github.com/maxstrikkers/OBA/assets/91873549/911b8caa-a664-4270-8ccf-74f401d58744)
-![filter](https://github.com/maxstrikkers/OBA/assets/91873549/9b5862e9-c980-4f54-9d94-0990f2a1d488)
 
 ## 5e Meeting
 De 5e meeting zou op woensdag 12 juni in de OBA plaatsvinden om 11 uur, maar iets voor 11 kregen we een mail dat het toch niet ging lukken. Onze opdrachtgever heeft aan de hand van het prototype wat we [live](https://oba-8foi.onrender.com/) hebben gezet toch wat feedback kunnen sturen.
