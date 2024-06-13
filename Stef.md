@@ -32,7 +32,7 @@ We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen a
 <img src="./media/v2-1.png" width="500px" alt="V1">
 <img src="./media/v2-2.png" width="500px" alt="V1">
 
-### Planning voor Week 2
+### Planning Week 1
 
 In week 1 was de planning nog een beetje aanvoelen aangezien het project net was begonnen en we nog even de goeie manier moesten vinden om te beginnen. Dus hebben we vooral samen het design gemaakt voor week 2.
 
@@ -62,7 +62,7 @@ Het hele gesprek is uitgetypt en te vinden [op deze link](https://github.com/max
 
 Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 
-### Planning voor Week 3
+### Planning Week 2
 * Maandag | prototype / design doorsturen
 * Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
 
@@ -151,7 +151,6 @@ Deze code doet het volgende:
 - Het gebruikt de respons van de server om de chatbot bij te werken zonder de hele pagina te herladen.
 
 # 3e meeting
-Met de opdrachtgever hebben we gesproken over het design. Hij vond de versie van maandag, die voor de tweede keer werd gestuurd, nog niet helemaal naar wens. Hij legde duidelijker uit wat hij wilde in het design. Op dat moment hadden we een apart filtermenu. Hij wil graag dat het filtermenu in de chat wordt getoond. Nu we dat duidelijk begrijpen, heeft Stef een design gemaakt voor de opdrachtgever, waarop we meteen feedback hebben ontvangen. Hij vond het design goed en gaan hierop verder.
 
 Op woensdag hadden we weer een meeting met Mark. Hieruit kwam dat de designs die we hadden doorgestuurd nogsteeds niet helemaal naar wens waren. Hij ging hier wat dieper in op wat zijn visie was. Al kreeg ik het idee dat hij het zelf ook niet zo goed wist. Hij wilde het design niet in 2 blokken opgedeelt hebben maar het moest voelen alsof het een geheel was. Ik ben daar meteen begonnen met het design aanpassen op zijn wensen en hierop heb ik meteen feedback gekregen. dit is het design waar hij wel blij mee was:
 
@@ -161,7 +160,7 @@ Op woensdag hadden we weer een meeting met Mark. Hieruit kwam dat de designs die
 We zijn begonnen met het koppelen van typesense. Eerst moest dit lokaal, en na veel proberen heeft max dit voor elkaar gekregen. zelf heb ik de basis wel voor elkaar gekregen maar niet goed genoeg om het te gebruiken in onze omgeving. 
 
 
-### Planning voor Week 4
+### Planning Week 3
 De planning voor week 4 was gewoon verder gaan met designen en de chatbot connectie goed maken.
 
 </details>
@@ -172,17 +171,47 @@ De planning voor week 4 was gewoon verder gaan met designen en de chatbot connec
 ## Intro
 In week 4 zijn we vooral verder gegaan met de laatste loodjes van het design en ben ik bezig geweest met designen en extra functies toevoegen aan de chatbot.
 
-### Planning voor Week 5
-* Maandag | 
-* Woensdag | 
+Op de eerste dag hadden we een gesprek met onze coach, Tamara, om te bespreken waar we staan en wat onze volgende stappen zijn. Hoewel de interface klaar is, is het design nog niet 100% goedgekeurd. Een van de vragen waar we nog over moeten beslissen is of we apart gaan filteren of dat we het filteren via de chatbot laten verlopen. Hoewel de opdrachtgever dit graag wil, zijn wij van mening dat dit geen goede oplossing is. Tamara heeft voorgesteld om een A/B-test uit te voeren met de gebruikers om te zien welke aanpak het beste werkt.
+
+## Testen
+
+Later deze week ben ik zelf bij mijn familie testen gaan uitvoeren op het huidige prototype. Ik heb in totaal 4 tests uitgevoerd en daar kwam dit uit:
+
+### Vragenlijst
+Hier heb je de vragenlijst die ik heb gebruikt om user tests uit te voeren:
+[Vragenlijst](https://github.com/maxstrikkers/OBA/wiki/User-test-vragenlijst). 
+
+
+### Resultaten
+
+Uit de testen is gebleken dat de filterknop niet handig en onduidelijk is en de filters standaard na het zoeken aan moeten springen in het scherm als blok. Mensen missen de filterknop en gebruiken vooral het zoekgedeelte om te filteren wanneer nodig. Ze gaven wel aan dat als de filters er meteen hadden gestaan ze deze wel zouden hebben gebruikt.
+
+Ook moet de zoekbalk naar de bovenkant van het scherm. Dit is omdat mensen van de navigatie aankomen en de pagina van boven naar beneden lezen. Zo is het dus duidelijker waar je mee moet beginnen.
+
+De nieuwe chat knop moet ook veel duidelijker aangegeven worden en moet een nieuwe plek krijgen. Mensen moeten meteen zien dat dat de manier is om een nieuwe chat te starten al voordat dit nodig is.
+
+### Planning Week 4
+De planning aan het begin van week 4 was vooral het testen en coderen van de chatbot. Na het gesprek met onze opdrachtgever zijn we aan de slag gegaan met het redesignen en bouwen van de aanpassingen die uit de user tests kwamen.
 </details>
 
 <details>
 <summary>Week 5</summary>
 
-### Planning voor Week 6
-* Maandag | prototype / design doorsturen
-* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+## Intro
+Week 5 begon voor mij met het bouwen en verbeteren van de detail pagina en de filter.
+
+## 5e Meeting
+De 5e meeting zou op woensdag 12 juni in de OBA plaatsvinden om 11 uur, maar iets voor 11 kregen we een mail dat het toch niet ging lukken. Onze opdrachtgever heeft aan de hand van het prototype wat we [live](https://oba-8foi.onrender.com/) hebben gezet toch wat feedback kunnen sturen.
+
+<img src="./media/feedback-1.png" width="450px" alt="Feedback 1">
+<img src="./media/feedback-2.png" width="450px" alt="Feedback 2">
+
+Nu hebben wij een lijstje gemaakt van de dingen die wij gaan doen:
+
+<img src="./media/todo.jpeg" width="700px" alt="To do">
+
+### Planning Week 5
+De planning van week 5:
 </details>
 
 <details>
