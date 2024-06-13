@@ -35,3 +35,25 @@ Bij het verder ontwikkelen van onze ideeën, hebben we besloten een robot aan he
 <img width="889" alt="v2-2" src="https://github.com/maxstrikkers/OBA/assets/91324635/654d3cb4-84b9-4205-8d6c-ab107b48aadb">
 <img width="535" alt="v2-1" src="https://github.com/maxstrikkers/OBA/assets/91324635/60d16c08-c1a5-4804-820c-f20c3081e0d5">
 <img width="535" alt="v2-1-1" src="https://github.com/maxstrikkers/OBA/assets/91324635/d52db532-327b-4200-860a-967dc6ad3e3f">
+
+
+# Week 2
+## Statische HTML
+
+We zijn begonnen met het bouwen van het ontwerp. We hebben eerst afspraken gemaakt over de structuur van onze code. Zo hebben we bijvoorbeeld besloten om onze titels in camelCase te schrijven. Daarnaast hebben we ervoor gekozen om voor elke partial een apart CSS-bestand te maken om het geheel overzichtelijk te houden.
+
+<img width="312" alt="code-1" src="https://github.com/maxstrikkers/OBA/assets/91324635/f5df3327-8fd1-4491-91c1-c336fef85ed6">
+
+## Code Implementatie
+
+
+
+Je kunt op de knoppen klikken om snel keuzes te maken.
+Je kunt al typen in het invoerveld, waarna de tekst in een tekstballon aan de rechterkant wordt weergegeven.
+## Tweede Meeting
+
+Elke woensdag hebben we een vergadering met de opdrachtgever. Deze week hebben we de vragenlijst besproken. Hieruit bleek onder andere dat de chatfunctie moet blijven bestaan wanneer de pagina wordt ververst. Mark had ook een schets gemaakt van hoe de AI en de data zouden moeten functioneren.
+
+Bespreking Ontwerp en Code
+
+Na het beantwoorden van de vragen hebben we ons ontwerp en de code gepresenteerd. Ze vonden het ontwerp leuk, maar hadden vragen over de robot en of deze niet te veel zou afleiden. Daarnaast wilden ze weten hoe de AI zich zal gedragen; moet de AI vriendelijk zijn of juist sarcastisch? Dit is iets waar we verder naar moeten kijken. Het hele gesprek is uitgeschreven en te vinden via deze link.
