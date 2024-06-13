@@ -72,12 +72,13 @@ Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 
 ## Intro
 Op maandag hebben we een nieuw ontwerp opgeleverd. Hierbij zijn de chat en de zoekresultaten horizontaal gerangschikt op de desktop.
-
-<img src="./media/v3-1.png" width="700px" alt="V 3">
-
 Voor mobiel hadden we twee versies. In de eerste versie zijn de chat en de zoekresultaten gescheiden, terwijl in de tweede versie de resultaten onder de chat staan.
 
+<img src="./media/v3-1.png" width="300px" alt="V 3">
 <img src="./media/v3-2.png" width="700px" alt="V 3">
+
+
+
 
 Deze designs kwamen voort uit het inspiratie opdoen door middel van chatgpt images. Door de toegang tot max zijn chatgpt 4o was dit een stuk beter te doen.
 
