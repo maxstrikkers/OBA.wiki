@@ -41,7 +41,7 @@ In week 2 hebben we samen gewerkt aan een begin van de code. Doordat we dit same
 Voor het gesprek op woensdag hadden we al een deel gebouwd:
 
 
-<img src="./media/code-2.png" height="700px" alt="Code 2">
+<img src="./media/code-2.png" height="700px" display="block" alt="Code 2">
 
 
 Er zaten ook al wat functionaliteiten in. Zo kon je op de suggesties in de chat drukken en werden die dan als tekstballonnetje in de tekst gezet.
