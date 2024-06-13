@@ -32,9 +32,9 @@ We hebben verder nagedacht over de ideeën en besloten een robot toe te voegen a
 <img src="./media/v2-1.png" width="500px" alt="V1">
 <img src="./media/v2-2.png" width="500px" alt="V1">
 
-### Planning Week 2
+### Planning voor Week 2
 
-In week 1 was de planning nog een beetje aanvoelen aangezien het project net was begonnen en we nog even de goeie manier moesten vinden om te beginnen. Dus hebben we vooral samen het design gemaakt.
+In week 1 was de planning nog een beetje aanvoelen aangezien het project net was begonnen en we nog even de goeie manier moesten vinden om te beginnen. Dus hebben we vooral samen het design gemaakt voor week 2.
 
 </details>
 <details>
@@ -62,7 +62,7 @@ Het hele gesprek is uitgetypt en te vinden [op deze link](https://github.com/max
 
 Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 
-### Planning Week 3
+### Planning voor Week 3
 * Maandag | prototype / design doorsturen
 * Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
 
@@ -70,7 +70,7 @@ Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 <details>
 <summary>Week 3</summary>
 
-### Planning Week 4
+### Planning voor Week 4
 * Maandag | prototype / design doorsturen
 * Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
 </details>
@@ -78,7 +78,7 @@ Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 <details>
 <summary>Week 4</summary>
 
-### Planning Week 5
+### Planning voor Week 5
 * Maandag | prototype / design doorsturen
 * Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
 </details>
@@ -86,7 +86,7 @@ Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 <details>
 <summary>Week 5</summary>
 
-### Planning Week 6
+### Planning voor Week 6
 * Maandag | prototype / design doorsturen
 * Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
 </details>
