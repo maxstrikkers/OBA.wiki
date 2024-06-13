@@ -3,7 +3,7 @@
 <details>
 <summary>Week 1</summary>
 
-Deze week ging vooral om het bekend worden met de opdracht. Daarom hebben we een [vragenlijst](https://github.com/maxstrikkers/OBA/wiki/Vragenlijst) voor de opdrachtgever opgesteld om zo een duidelijke debrief te kunnen maken. Helaas kon ik door werk niet bij het gesprek zijn maar er is een opname gemaakt en een 
+Deze week ging vooral om het bekend worden met de opdracht. Daarom hebben we een [vragenlijst](https://github.com/maxstrikkers/OBA/wiki/Vragen-1) voor de opdrachtgever opgesteld om zo een duidelijke debrief te kunnen maken. Helaas kon ik door werk niet bij het gesprek zijn maar er is een opname gemaakt en een 
 [genoteerde versie](https://github.com/maxstrikkers/OBA/wiki/14%E2%80%905%E2%80%9024) zodat ik die later terug kon luisteren/lezen.
 
 [Dit](https://github.com/maxstrikkers/OBA/wiki/Debrief) was de debrief die we toen hebben opgesteld.
