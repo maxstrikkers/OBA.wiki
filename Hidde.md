@@ -38,7 +38,6 @@ In week 2 hebben we samen gewerkt aan een begin van de code. Doordat we dit same
 
 <img src="./media/code-1.png" width="200px" alt="Code 1">
 
-
 Voor het gesprek op woensdag hadden we al een deel gebouwd:
 
 
