@@ -200,18 +200,25 @@ De planning aan het begin van week 4 was vooral het testen en coderen van de cha
 ## Intro
 Week 5 begon voor mij met het bouwen en verbeteren van de detail pagina en de filter.
 
+<img src="./media/details-1.png" width="450px" alt="details1">
+<img src="./media/filter-1.png" width="450px" alt="filter1">
+![details](https://github.com/maxstrikkers/OBA/assets/91873549/911b8caa-a664-4270-8ccf-74f401d58744)
+![filter](https://github.com/maxstrikkers/OBA/assets/91873549/9b5862e9-c980-4f54-9d94-0990f2a1d488)
+
 ## 5e Meeting
 De 5e meeting zou op woensdag 12 juni in de OBA plaatsvinden om 11 uur, maar iets voor 11 kregen we een mail dat het toch niet ging lukken. Onze opdrachtgever heeft aan de hand van het prototype wat we [live](https://oba-8foi.onrender.com/) hebben gezet toch wat feedback kunnen sturen.
 
 <img src="./media/feedback-1.png" width="450px" alt="Feedback 1">
 <img src="./media/feedback-2.png" width="450px" alt="Feedback 2">
 
-Nu hebben wij een lijstje gemaakt van de dingen die wij gaan doen:
+## Verdeling
+
+Toen we deze feedback hadden gekregen zijn we vrijwel meteen een verdeling gaan maken voor wie wat allemaal gaat doen. Hierin heb ik zelf een groot aantal kleine taken genomen zodat ik andere kan ondersteunen nadat ik hiermee klaar was, dus in essentie de finetuning.
 
 <img src="./media/todo.jpeg" width="700px" alt="To do">
 
 ### Planning Week 5
-De planning van week 5:
+De planning van week 5 was een echte sprint. Het waren de laatste loodjes leggen. Toch hebben we niet alles gedaan wat in de feedback mail stond. Sommige dingen waren toch net even te groot om in 1 week af te krijgen. Maar we hebben dit ook goed aangegeven bij onze opdrachtgever.
 </details>
 
 <details>
