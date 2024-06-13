@@ -58,7 +58,7 @@ Er zaten ook al wat functionaliteiten in. Zo kon je op de suggesties in de chat 
 We hadden afgesproken met Mark (de opdrachtgever) om elke woensdag een meeting te hebben op locatie in de OBA.
 We hadden wat vragen opgesteld en hebben veel gepraat over de opdracht. Mark heeft voor ons een schets gemaakt hoe de verschillende databases en api werken. 
 <p align="center">
-<img src="./media/code-2.png" width="700px" alt="Code 2">
+<img src="./media/mark-1.png" width="700px" alt="Code 2">
 </p>
 Na de vragen hebben we ons ontwerp laten zien. De robot werd leuk gevonden maar ook werd er gevraagd om na te denken of de robot niet te veel afleidt. Zelf vonden we dat de robot misschien een beetje kinderachtig was. [Hier](https://github.com/maxstrikkers/OBA/wiki/22%E2%80%905%E2%80%9024) is het volledige gesprek te vinden.
 
