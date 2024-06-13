@@ -1,4 +1,4 @@
-# Productbiografie Hidde van der Plaat
+# Productbiografie Hidde
 
 <details>
 <summary>Week 1</summary>
