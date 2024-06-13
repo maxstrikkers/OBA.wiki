@@ -63,10 +63,11 @@ document.addEventListener("DOMContentLoaded", function() {
 ```
 
 **addChatBubble:** Deze functie voegt een nieuwe chatbubbel toe aan het chatvenster. Het accepteert tekst en een zijde (links of rechts) als parameters.
-DOMContentLoaded: Dit evenement zorgt ervoor dat de code pas wordt uitgevoerd nadat de volledige HTML-pagina is geladen.
-Button Click Events: Voor elke knop in de chatButtonGrid worden click events ingesteld. Wanneer een knop wordt ingedrukt, wordt de waarde van de knop als een chatbubbel weergegeven en wordt de hoogte van het chatvenster aangepast.
-Form Submit Event: Dit event luistert naar het verzenden van het zoekformulier. Bij het indienen van het formulier wordt de ingevoerde tekst als een chatbubbel weergegeven.
-Enter Key Event: Dit luistert naar de Enter-toets in het zoekinvoerveld. Wanneer Enter wordt ingedrukt, wordt de ingevoerde tekst als een chatbubbel weergegeven.
+
+**DOMContentLoaded:** Dit evenement zorgt ervoor dat de code pas wordt uitgevoerd nadat de volledige HTML-pagina is geladen.
+**Button Click Events:** Voor elke knop in de chatButtonGrid worden click events ingesteld. Wanneer een knop wordt ingedrukt, wordt de waarde van de knop als een chatbubbel weergegeven en wordt de hoogte van het chatvenster aangepast.
+**Form Submit Event:** Dit event luistert naar het verzenden van het zoekformulier. Bij het indienen van het formulier wordt de ingevoerde tekst als een chatbubbel weergegeven.
+**Enter Key Event:** Dit luistert naar de Enter-toets in het zoekinvoerveld. Wanneer Enter wordt ingedrukt, wordt de ingevoerde tekst als een chatbubbel weergegeven.
 
 ![code-2](https://github.com/maxstrikkers/OBA/assets/91324635/4c1412c1-32c0-4363-b2b4-751ea91b4993)
 
