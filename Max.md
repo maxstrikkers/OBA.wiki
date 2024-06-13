@@ -15,6 +15,9 @@ Onze opdracht bestaat uit het ontwikkelen van een omgeving waarin gebruikers in 
 De volgende dag hebben wij met het team gebrainstormd over verschillende ontwerpideeën en meerdere schetsen gemaakt.
 
 We hebben afgesproken om deze week verder te werken aan de uitwerking van deze schetsen. Volgende week willen we verschillende uitgewerkte concepten in Figma aan Mark presenteren om te evalueren welke het beste werkt.
+![eersteSchetsen](https://github.com/maxstrikkers/OBA/assets/91324635/d34f2395-b0d5-4543-bf55-e3f6fbc19d0f)
+![eersteSchetsen2](https://github.com/maxstrikkers/OBA/assets/91324635/207bef78-1e37-4ce7-8963-ce6d95e33bd2)
+
 
 ## Ontwerp
 
