@@ -94,8 +94,6 @@ Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 <details>
 <summary>Week 6</summary>
 
-### Planning Week 7
-* Maandag | prototype / design doorsturen
-* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+
 </details>
 
