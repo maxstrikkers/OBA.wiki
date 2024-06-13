@@ -70,5 +70,32 @@ Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 <details>
 <summary>Week 3</summary>
 
+### Planning Week 4
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+</details>
 
+<details>
+<summary>Week 4</summary>
+
+### Planning Week 5
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+### Planning Week 6
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+</details>
+
+<details>
+<summary>Week 6</summary>
+
+### Planning Week 7
+* Maandag | prototype / design doorsturen
+* Woensdag | Prompting / Werkende prototype in typesense / lokale installatie.
+</details>
 
