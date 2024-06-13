@@ -109,6 +109,8 @@ Hierbij is de zoekbalk bovenaan geplaatst, terwijl de chat links en de resultate
 
 Hierbij heb ik veel gewerkt in Figma. Ik heb gelet op pixel perfect en een cleanere vormgeving. Ik had meerdere versies gemaakt waaruit wij als team konden kiezen om naar Mark te sturen. 
 
+Zie [Figma file](https://www.figma.com/design/ZVejF4r3RXHE5GC991h7GQ/Oba?node-id=0%3A1&t=y0rKJeG9YPvybKWo-1)
+
 <img src="./media/designs-versions.png" width="700px" alt="Design versions">
 
 ### Chtatbot JS
