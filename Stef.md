@@ -200,8 +200,9 @@ De planning aan het begin van week 4 was vooral het testen en coderen van de cha
 ## Intro
 Week 5 begon voor mij met het bouwen en verbeteren van de detail pagina en de filter.
 
-<img src="./media/details-1.png" width="450px" alt="details1">
-<img src="./media/filter-1.png" width="450px" alt="filter1">
+<img src="https://github.com/maxstrikkers/OBA/assets/91873549/96f90c92-997e-4ca5-abf0-1e482bcb187d" width="450px" alt="details1">
+<img src="https://github.com/maxstrikkers/OBA/assets/91873549/687e830b-c566-467e-b6aa-393db7468dcd" width="450px" alt="filter1">
+
 
 ## 5e Meeting
 De 5e meeting zou op woensdag 12 juni in de OBA plaatsvinden om 11 uur, maar iets voor 11 kregen we een mail dat het toch niet ging lukken. Onze opdrachtgever heeft aan de hand van het prototype wat we [live](https://oba-8foi.onrender.com/) hebben gezet toch wat feedback kunnen sturen.
