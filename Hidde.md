@@ -63,7 +63,7 @@ We hadden wat vragen opgesteld en hebben veel gepraat over de opdracht. Mark hee
 Na de vragen hebben we ons ontwerp laten zien. De robot werd leuk gevonden maar ook werd er gevraagd om na te denken of de robot niet te veel afleidt. Zelf vonden we dat de robot misschien een beetje kinderachtig was.
 
 
-[vragenlijst](https://github.com/maxstrikkers/OBA/wiki/Vragen-1) is het volledige gesprek te vinden.
+[Hier](https://github.com/maxstrikkers/OBA/wiki/22%E2%80%905%E2%80%9024) is het volledige gesprek te vinden.
 
 
 Aan het einde van het gesprek hebben we een to-do lijstje gemaakt voor de komende week:
