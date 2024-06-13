@@ -223,6 +223,8 @@ De planning van week 5 was een echte sprint. Het waren de laatste loodjes leggen
 <details>
 <summary>Week 6</summary>
 
+## Intro
+Week 6 is vooral de aller laatste loodjes fixen en het voorbereiden van de presentatie. We moeten deze week een presentatie geven voor de opdrachtgever.
 
 </details>
 
