@@ -75,7 +75,23 @@ Aan het einde van het gesprek hebben we een to-do lijstje gemaakt voor de komend
 </details>
 
 
+<details>
+<summary>Week 3</summary>
+Aan het eind van week 2 hebben we samen gewerkt aan een nieuw design en die is op maandag afgemaakt en verstuurd. Hier hebben we de chat en de resultaten naast elkaar gezet zodat de chat altijd in beeld kan zijn.
+<p align="center">
+<img src="./media/v3-1.png" width="700px" alt="V 3">
+</p>
 
+Voor mobiel wisten we het nog niet helemaal zeker dus hebben we twee versies uitgewerkt. Bij de een kan je de chat weghalen en omhoog halen met een knop. De ander heeft de resultaten onder de chat.
+<p align="center">
+<img src="./media/v3-2.png" width="700px" alt="V 3">
+</p>
+
+Daar kregen we deze feedback op:
+
+
+
+</details>
 
 
 
