@@ -237,7 +237,7 @@ Nu hebben wij een lijstje gemaakt van de dingen die wij gaan doen:
 <img src="./media/todo.jpeg" width="700px" alt="To do">
 
 ### Leesniveau
-<img src="./media/filters.png" width="700px" alt="Filters">
+<img src="./media/filters.png" width="300px" alt="Filters">
 Max kwam met feedback: In het filteren hebben wij nu leesniveau's: A, B, C etc. Maar wat betekend dat nu eigenlijk? 
 
 Ik ging googlen om te kijken naar die vraag. Ik kwam er op uit dat het leesnivau's zijn op leeftijden:
