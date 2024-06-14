@@ -114,8 +114,133 @@ Ook hebben we tijdens de meeting gepraat over het installeren en gebruiken van t
 
 <details>
 <summary>Week 4</summary>
-</details>
+Deze week hebben we gewerkt aan het ophalen van boeken uit de oba database. Dat is uiteindelijk gelukt. 
 
+## Meeting 4
+
+We hadden deze week weer een meeting met Mark. We waren het niet helemaal eens met hem over hoe we het filteren gingen doen. Mark wilde nameijk dat dit via de conversation gaat met de chatbot. Wij vonden dat dit ook aangeboden moet worden via een filter form in de pagina. De tip die Tamara gaf was dat we moesten gaan testen zodat we in het gesprek met Mark bewijs hadden waarom onze oplossing beter is. Stef heeft wat tests gedaan met een [vragenlijst](https://github.com/maxstrikkers/OBA/wiki/User-test-vragenlijst).Tijdens de meeting hebben we Mark kunnen overtuigen. De dingen die we uit de test kwamen:
+
+- Liever een uitgeklapt filter menu
+- search bar boven is duidelijker
+- Nieuwe chat knop wordt vaak niet begrepen
+
+Ook heeft Mark ons een nieuwe model-ID gegeven waarmee onze ai beter werkt.
+
+Van het hele gesprek zijn [notities](https://github.com/maxstrikkers/OBA/wiki/06%E2%80%906%E2%80%9024) gemaakt.
+
+## Covers
+Het ophalen van de covers van de boeken moet gebeuren met een andere api omdat de oba database geen covers bevat. Ik had de taak gekregen om hieraan te werken en heb er lang mee gestoeid. Uiteindelijk is het samen met hulp van max gelukt dit voor elkaar te krijgen:
+
+```javascript
+async function addCoverImageToDocuments(searchResults) {
+  let finalResults = searchResults;
+
+  // Maak een array van fetch promises
+  const fetchPromises = finalResults.map((item) =>
+    fetch(
+      `https://cover.biblion.nl/coverlist.dll/?doctype=morebutton&bibliotheek=oba&style=0&ppn=${item.document.ppn}&isbn=&lid=&aut=&ti=&size=150`
+    )
+      .then((response) => {
+        if (!response.ok) throw new Error("Netwerk respons was niet ok.");
+        item.document.coverUrl = response.url;
+      })
+      .catch((error) => {
+        console.error("Er is een fout opgetreden:", error);
+      })
+  );
+
+  // Wacht tot alle fetch promises zijn voltooid
+  await Promise.all(fetchPromises);
+
+  // Return de resultaten
+  return finalResults;
+}
+```
+Er wordt in deze functie voor elk object dat een boek voorsteld een extra parameter toegevoegd die de bron van de cover van dat boek bevat. Uiteindelijk wordt dan de array met boeken eerst door deze functie gehaald voordat ze geladen worden op de pagina.
+
+</details>
+<details>
+<summary>Week 5</summary>
+Deze week zijn we verder gegaan met de feedback en is er gewerkt aan dingen die nog niet goed waren. Zo werkte de mobiele versie nog niet helemaal goed.
+
+## Meeting 5
+
+We hadden een meeting gepland met Mark op woensdag maar op het laatste moment werd dat door hem gecanceld. Wel stuurde hij een mail met feedback op ons project die nu op [OnRender](https://oba-8foi.onrender.com/) staat.
+
+Dit was de feedback die hij gaf:
+
+"Hi Team,
+
+ik vind de live omgeving er goed uitzien en duidelijk! De functies zijn goed doordacht en dit kunnen we voor test gebruiken
+
+
+pointers:
+
+
+
+design:
+
+lijn tussen navigatie en functies: verwijderen
+uitlijning navigatie en logo
+
+zoekbalk: default tekst meer duidelijk?: bv beschrijf wat je zoeket
+zoekknop: meer material design,
+filter:
+sorteren: kan niet, verwijderen
+filteren: boeken, dvd, blu-ray, cd, activiteiten, over oba
+leesniveau:
+
+leren lezen
+
+alles (default)
+
+a
+b
+c
+d
+fictie volwassenen
+
+info tot 9 jaar
+info ouder dan 9 jaar
+info volwassenen  
+
+er zijn meerdere filters mogelijk deze tonen als horizontale resultaat carroussels?
+als een filter wordt aangeklikt wordt de huidige zoekopdracht opnieuw uitgevoerd met de filter(s) actief
+
+resultaten:
+
+ontdubbelen, ik zorg nog voor een voorbeeld van api aanroep met dedup (ontdubbeling)
+wat kunnen we doen aan geen plaatjes? als er geen plaat je is dan wordt het resultaat nie tgetoond?
+
+conversatie:
+probeer de tekst zo te formateren dat de titels meer duidelijk worden, en linken naar de detailpagina?
+misschien zijn de auteurs niet nodig?
+de conversatie lijkt nu niet de voorgaande conversatie te relateren aan de zoekopdracht?
+
+Hebben jullie nog een geupdate conversational prompt?
+
+logging:
+voor het testen willen we loggen, we willen dat de gesprekken worden opgeslagen zodat we deze kunnen analyseren. Daarnaast willen we graag weten of het resultaat naar tevredenheid is. PRobeer een controlevraag in het prompt te forceren
+bv door na iedere zoekopdracht te vragen of dit het gewenste resultaat heeft opgeleverd.
+
+Als jullie vragen hebben dan kan ik morgenochtend vroeg ook nog wat beantwoorden (8:30-9 uur). Dit is dan telefonisch, want ik ben onderweg.
+
+Groet en fijne dag!"
+
+Wij vonden dit nogal veel voor de laatste week dus hebben we samen een lijstje gemaakt van al zijn punten en gekeken naar een verdeling en naar punten die we niet meer gaan doen:
+
+<p align="center">
+<img src="./media/todo.jpeg" width="700px" alt="To do">
+</p>
+
+We hebben dit in een mail naar hem teruggestuurt.
+
+Vrijdag hebben we met Mark de meeting gehad en hij gaf aan dat hij het prima vond dat we een aantal dingen lieten liggen. We hebben het gehad over het filteren en hij heeft wat aanwijzingen gegeven over hoe hij dat zelf heeft aangepakt. Ook hebben we wat tests gedaan in ons project met betrekking tot de ai prompt. Die werkt namelijk nog niet zoals zou moeten. 
+
+## Filteren
+
+Ik heb deze week gewerkt aan het filter. Het is mij gelukt om een parameter toe te voegen aan de boek objecten om zo daarop te kunnen filteren. Het is mij alleen niet gelukt het te gebruiken met de code die gezochte boeken weergeven. Omdat we allemaal druk waren hebben we ervoor gekozen hier maandag op terug te komen. Ook vond ik dat de filteropties de Mark wilde niet allemaal te vinden waren in de database. Mark zijn hulp van vrijdag zou dat moeten oplossen.
+</details>
 
 
 
