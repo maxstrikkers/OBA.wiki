@@ -99,7 +99,17 @@ Toen hebben we dit ontwerp gemaakt:
 <img src="./media/v4-1.png" width="700px" alt="V 4">
 </p>
 
-Hier is het zoeken boven gezet.
+Hier is het zoeken boven gezet. Verder is deze week liquid geimplementeerd en is er een begin gemaakt van javascript om data mee te geven van de gebruiker uit de chat.
+
+## Meeting 3
+
+We hebben nog een meeding gehad en mark was nog niet helemaal tevreden over het design. we hebben ter plekke met hem gekeken naar een beter design en zijn er samen tijdens de meeting uitgekomen. Dit was na de meeting het design:
+
+<p align="center"
+<img src="./media/v5-1.png" width="700px" alt="V 5">
+</p>
+
+Ook hebben we tijdens de meeting gepraat over het installeren en gebruiken van typesense en hebben we het voor elkaar gekregen een verbinding te maken tussen onze website en de typesense cloud.
 </details>
 
 
