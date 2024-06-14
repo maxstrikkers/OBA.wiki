@@ -112,6 +112,9 @@ We hebben nog een meeding gehad en mark was nog niet helemaal tevreden over het 
 Ook hebben we tijdens de meeting gepraat over het installeren en gebruiken van typesense en hebben we het voor elkaar gekregen een verbinding te maken tussen onze website en de typesense cloud.
 </details>
 
+<details>
+<summary>Week 4</summary>
+</details>
 
 
 
