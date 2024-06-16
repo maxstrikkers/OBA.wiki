@@ -82,7 +82,7 @@ app.post('/search', function(req, res) {
   });
 });
 ```
-
+#### Weergeven van Zoekresultaten:
 ```js
         const resultData = data.results;
         const resultsSection = document.getElementById("results-section");
@@ -116,7 +116,7 @@ app.post('/search', function(req, res) {
     .catch((error) => console.error("Error:", error));
 }
 ```
-#### Weergeven van Zoekresultaten:
+
 - Resultaten Data: De zoekresultaten uit de response worden opgeslagen in resultData.
 - Leegmaken van Resultaten Sectie: De resultaten sectie (resultsSection) wordt leeggemaakt om plaats te maken voor de nieuwe resultaten.
 - Nieuwe Artikelen: Voor elk resultaat wordt een nieuw artikel (article) gecreëerd, met de juiste inhoud zoals een boekomslag en titel.
