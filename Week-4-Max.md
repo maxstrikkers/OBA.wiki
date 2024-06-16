@@ -40,3 +40,20 @@ async function searchTypesense(query) {
 - API-sleutel en Query: De API-sleutel wordt opgehaald uit de omgevingsvariabelen. De query wordt URL-gecodeerd om ervoor te zorgen dat spaties correct worden behandeld.
 - Request: Een HTTP GET-verzoek wordt naar Typesense gestuurd met de geëncodeerde query.
 - Response Handling: De response wordt gecontroleerd op succes, en indien succesvol, worden de gegevens omgezet naar JSON en in de console gelogd. Eventuele fouten worden opgevangen en gelogd.
+
+
+### Route voor zoeken
+```js
+app.post('/search', function(req, res) {  
+  let conversation = req.body.bubbles;
+  const message = {
+    content: req.body.query,
+    class: 'right'
+  };
+  conversation.push(message);
+
+  searchTypesense(message.content);
+
+  res.render('components/chatbot-body', { messages: conversation });
+});
+```
