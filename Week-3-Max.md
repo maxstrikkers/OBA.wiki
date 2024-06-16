@@ -52,7 +52,7 @@ function showTypingBubble() {
     return typingBubble;
 }
 
-```
+```js
 ### Uitleg van de code:
 
 Deze functie creëert een typende indicatie (typing bubble) die verschijnt wanneer de chatbot aan het typen is en verwijdert deze na een korte tijd.
@@ -66,7 +66,7 @@ Deze functie creëert een typende indicatie (typing bubble) die verschijnt wanne
 Deze aanpak zorgt voor een gebruiksvriendelijke ervaring door de gebruiker te laten weten dat de chatbot aan het verwerken is.
 
 Daarnaast heb ik een functie toegevoegd om welkomsberichten weer te geven wanneer de chatbot wordt geopend:
-```
+```js
 // Functie om welkomsberichten weer te geven
 function showWelcomeMessage() {
     let delay = 0;
@@ -118,7 +118,8 @@ Deze functie zorgt ervoor dat de chatbot een reeks welkomsberichten weergeeft wa
 Deze functie verbetert de gebruikerservaring door de gebruiker te verwelkomen en duidelijk te maken hoe de chatbot gebruikt kan worden.
 
 Daarnaast heb ik een functie toegevoegd om welkomsberichten weer te geven wanneer de chatbot wordt geopend:
-```// Functie om welkomsberichten weer te geven
+```js
+// Functie om welkomsberichten weer te geven
 function showWelcomeMessage() {
     let delay = 0;
     const welcomeMessages = [
