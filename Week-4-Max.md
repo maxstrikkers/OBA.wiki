@@ -1,0 +1,37 @@
+In week 4 ben ik bezig geweest met het ophalen van de resultaten uit de Typesense database en het verbinden van de Typesense database van de opdrachtgever. Hieronder volgt de uitleg van de code die hiervoor is geschreven.
+
+###Initialisatie en Configuratie
+
+```js
+require('dotenv').config();
+process.env.TYPESENSEAPIKEY
+```
+We beginnen met het laden van de dotenv module om omgevingsvariabelen uit een `.env` bestand te lezen. Dit stelt ons in staat om gevoelige informatie zoals API-sleutels veilig te houden. De Typesense API-sleutel wordt opgehaald uit de omgevingsvariabelen.
+
+###Functie om te Zoeken in Typesense
+```js
+async function searchTypesense(query) {
+    const apiKey = process.env.TYPESENSEAPIKEY;
+    const encodedQuery = encodeURIComponent(query).replace(/%20/g, '+');
+    const url = `http://localhost:8108/collections/obadbx/documents/search?q=${encodedQuery}&query_by=titel`;
+    console.log(url);
+    
+    try {
+      const response = await fetch(url, {
+        method: 'GET',
+        headers: {
+          'X-TYPESENSE-API-KEY': apiKey
+        }
+      });
+  
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+  
+      const data = await response.json();
+      console.log(data);
+    } catch (error) {
+      console.error('Error searching Typesense:', error);
+    }
+}
+```
