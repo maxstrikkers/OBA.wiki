@@ -57,3 +57,63 @@ app.post('/search', function(req, res) {
   res.render('components/chatbot-body', { messages: conversation });
 });
 ```
+
+#### Uitleg van de Code:
+- Post Route: Een POST-route voor /search wordt gedefinieerd. Deze route behandelt zoekopdrachten van de gebruiker.
+- Conversatie: De conversatie van de gebruiker wordt bijgewerkt met het nieuwe bericht.
+- Zoekfunctie: De searchTypesense functie wordt aangeroepen met de inhoud van het nieuwe bericht.
+- Renderen: Het bijgewerkte chatbot-venster wordt gerenderd met de nieuwe berichten.
+Probleem en Aanpassing
+
+We kwamen een probleem tegen waarbij Typesense zowel AI-antwoorden als zoekresultaten geeft. Eerst renderde de chatbot alleen de AI-resultaten en geen boekresultaten. Dit hebben we als volgt aangepast:
+
+#### Aangepaste zoekfunctie
+```js
+async function searchTypesense(query) {
+    const url = `https://j6wg7ln8zo0ity15p-1.a1.typesense.net/multi_search`;
+    try {
+        const params = new URLSearchParams({
+            'q': query, 
+            'conversation': 'true', 
+            'conversation_model_id': '0aa6ecfe-dcd7-469c-ba9f-cb407d0a9499',
+            'searches': JSON.stringify([
+                {
+                    "collection": "obadbx",
+                    "query_by": "embedding",
+                    "per page": "6",
+                    "prefix":"false",
+                    "include_fields": "titel,beschrijving,auteur,ppn"
+                }
+            ])
+        });
+
+        const response = await fetch(`${url}?${params}`, {
+            method: 'POST',
+            headers: {
+                'X-TYPESENSE-API-KEY': process.env.TYPESENSEAPIKEY,
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                "searches": [
+                    {
+                        "collection": "obadbx",
+                        "query_by": "embedding",
+                        "per page": "6",
+                        "prefix":"false",
+                        "include_fields": "titel,beschrijving,auteur,ppn"
+                    }
+                ]
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+
+        const data = await response.json();
+        console.log(data.results[0].hits);
+    } catch (error) {
+        console.error('Error searching Typesense:', error);
+    }
+}
+```
