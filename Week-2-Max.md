@@ -10,7 +10,7 @@ Na het opstellen van deze structuur zijn we begonnen met het opzetten van de Nod
 ## Code Implementatie
 Wij wilden voor de tweede meeting een proof of concept laten zien aan de opdrachtgever. Daarom hebben wij op basis van onze schetsen een design gemaakt in HTML en dit vervolgens gevuld met demoresultaten. Op dit moment had ik ervoor gezorgd dat de chats die de gebruiker invulde, getoond werden in de chatbot zelf.
 
-```
+```js
 function addChatBubble(text, side) {
     const chat = document.getElementById('chatbotMain');
     const newBubble = document.createElement("div");
