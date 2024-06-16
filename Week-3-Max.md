@@ -2,7 +2,7 @@ In deze week ben ik bezig geweest met het verbinden van Typesense en ervoor zorg
 
 Daarnaast heb ik een typing bubble gemaakt, zodat het voor de gebruiker lijkt alsof de chatbot aan het typen is en niet zonder input wacht. Dit heb ik als volgt gedaan:
 
-```
+```js
 // Functie om een typende indicatie te tonen
 function showTypingBubble() {
     const typingBubble = document.createElement('div');
