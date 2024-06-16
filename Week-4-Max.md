@@ -117,3 +117,6 @@ async function searchTypesense(query) {
     }
 }
 ```
+#### Uitleg van de code:
+- Search Parameters: De zoekparameters worden ingesteld om te zoeken in de obadbx collectie met specifieke velden.
+- Request en Response: Het verzoek wordt verzonden en de response wordt gecontroleerd en gelogd.
