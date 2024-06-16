@@ -82,3 +82,44 @@ app.post('/search', function(req, res) {
   });
 });
 ```
+
+```js
+        const resultData = data.results;
+        const resultsSection = document.getElementById("results-section");
+        resultsSection.innerHTML = "";
+        resultData.forEach((result) => {
+            const article = document.createElement("article");
+            article.classList.add('book-result');
+            const img = document.createElement("img");
+            img.src = result.document.coverUrl;
+            img.alt = "book cover";
+
+            img.addEventListener('load', function() {
+                if (img.naturalWidth == 1 && img.naturalHeight == 1) {
+                    img.src = "./img/no-cover.jpeg";
+                    result.document.coverUrl = "./img/no-cover.jpeg";
+                }
+            });
+
+            article.appendChild(img);
+
+            const h5 = document.createElement("h5");
+            h5.textContent = result.document.titel;
+            article.appendChild(h5);
+
+            resultsSection.appendChild(article);
+            article.addEventListener('click', () => {
+                openDetail(result.document.coverUrl, result.document.titel, result.document.ppn, result.document.beschrijving, result.document.auteur);
+            });
+        });
+    })
+    .catch((error) => console.error("Error:", error));
+}
+```
+- Resultaten Data: De zoekresultaten uit de response worden opgeslagen in resultData.
+- Leegmaken van Resultaten Sectie: De resultaten sectie (resultsSection) wordt leeggemaakt om plaats te maken voor de nieuwe resultaten.
+- Nieuwe Artikelen: Voor elk resultaat wordt een nieuw artikel (article) gecreëerd, met de juiste inhoud zoals een boekomslag en titel.
+- Afbeelding en Titel: De boekomslag (img) en titel (h5) worden toegevoegd aan het artikel.
+- Fallback voor Boekomslag: Als de afbeelding niet correct wordt geladen, wordt een placeholder-afbeelding ingesteld.
+- Toevoegen aan DOM: De nieuwe artikelen worden toegevoegd aan de resultaten sectie (resultsSection).
+- Klikbare Artikelen: Een klik-event wordt toegevoegd aan elk artikel om details van het boek te tonen wanneer erop wordt geklikt.
