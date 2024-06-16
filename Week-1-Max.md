@@ -1,5 +1,3 @@
-# Week 1
-
 ## Introductie
 
 Op de eerste dag hebben we gezamenlijk een vragenlijst samengesteld voor onze opdrachtgever. We hadden met Mark Vos, onze contactpersoon, afgesproken om op 14 mei 2024 in het OBA-gebouw naast Amsterdam Centraal te ontmoeten.
