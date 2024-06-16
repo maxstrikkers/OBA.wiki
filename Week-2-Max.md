@@ -1,4 +1,3 @@
-# Week 2
 ## Statische HTML
 
 We zijn begonnen door met het team samen te bepalen hoe wij onze HTML en CSS zouden indelen. We hebben ervoor gekozen om de titels in camelCase te schrijven en om elk item, zoals de chatbot, resultaten en header, in een apart component te plaatsen. Ook hebben we een apart CSS-bestand voor elke partial gemaakt om de code zo overzichtelijk mogelijk te houden.
