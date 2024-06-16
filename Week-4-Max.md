@@ -1,6 +1,6 @@
 In week 4 ben ik bezig geweest met het ophalen van de resultaten uit de Typesense database en het verbinden van de Typesense database van de opdrachtgever. Hieronder volgt de uitleg van de code die hiervoor is geschreven.
 
-###Initialisatie en Configuratie
+### Initialisatie en Configuratie
 
 ```js
 require('dotenv').config();
@@ -8,7 +8,7 @@ process.env.TYPESENSEAPIKEY
 ```
 We beginnen met het laden van de dotenv module om omgevingsvariabelen uit een `.env` bestand te lezen. Dit stelt ons in staat om gevoelige informatie zoals API-sleutels veilig te houden. De Typesense API-sleutel wordt opgehaald uit de omgevingsvariabelen.
 
-###Functie om te Zoeken in Typesense
+### Functie om te Zoeken in Typesense
 ```js
 async function searchTypesense(query) {
     const apiKey = process.env.TYPESENSEAPIKEY;
