@@ -231,6 +231,8 @@ Op woensdag zouden wij een 5e meeting hebben maar dat ging niet door. Dat wordt 
 
 Deze feedback is feedback aan de code. Dit soort dingen bijvoorbeeld het loggen hebben wij de afgelopen weken helemaal niet gehoord en nu opeens komt hij hier mee. Dit zijn soort dingen wat goed was als we niet zo lang op het design hebben gezeten. 
 
+Tijdens de meeting op vrijdag hebben we ervoor gezorgd dat de link naar de boekdetails correct functioneert. We hebben ook besproken hoe we kunnen voorkomen dat dubbele boeken worden getoond. Max zal ervoor zorgen dat boeken met dezelfde PPNS niet in de resultaten worden weergegeven. Daarnaast zijn er enkele stijlpunten besproken, zoals het aanpassen van de header en het wijzigen van de kleur rood naar paars.
+
 <img src="./media/feedback-1.png" width="700px" alt="Feedback 1">
 <img src="./media/feedback-2.png" width="700px" alt="Feedback 2">
 
@@ -257,3 +259,4 @@ Maar onze filters hebben ook: Leeftijden met:
 - 18 +
 
 Al deze filters zijn filters die de opdrachtgever in het prototype wilt hebben. Wij als team gingen met elkaar sparren: Is dit nu niet dubbel? 
+
