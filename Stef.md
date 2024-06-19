@@ -235,7 +235,7 @@ Ik had mijn taken al behoorlijk snel af dus heb ik het logging van hidde overgen
 
 Mijn taak deze week was dus het fixen van een aantal kleine dingen en het toevoegen van het logging systeem. 
 
-### Logging
+## Logging
 
 Het toevoegen van het logging systeem was een stuk lastiger dan ik initieel dacht. Het idee was dat ik een rating text bubble zou laten zien met een aantal sterren erin die je kon aanklikken om een rating te geven, Deze rating werd dan verstuurd als je op versturen drukte. Wanneer je deze rating gaf zou de alle data die relevant is naar de server worde gestuurd om vervolgens ergens gebruikt te worden. Dit bleek niet zo simpel te zijn. Sinds alle data niet globaal was heb ik de hele structuur om moeten gooien van ons javascript bestand. Maar uiteindelijk en met wat kleine aanpassingen hebben we het toch voor elkaar gekregen.
 
@@ -259,7 +259,7 @@ app.post('/log', (req, res) => {
 });
 ```
 
-### Andere taken
+## Andere taken
 
 Andere taken waar ik aan heb gewerkt deze week zijn onder andere:
 
@@ -271,7 +271,7 @@ Andere taken waar ik aan heb gewerkt deze week zijn onder andere:
 
 Dit waren een aantal kleine dingen die gedaan moesten worden, Een beetje finishing touches maken.
 
-### Readme
+## Readme
 
 Hiernaast heb ik ook de readme geschreven met een aantal dingen erin over hoe de applicatie werkt en hoe je hem installeerd.
 
