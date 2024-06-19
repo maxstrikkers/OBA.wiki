@@ -260,3 +260,12 @@ Maar onze filters hebben ook: Leeftijden met:
 
 Al deze filters zijn filters die de opdrachtgever in het prototype wilt hebben. Wij als team gingen met elkaar sparren: Is dit nu niet dubbel? 
 
+## Week 6
+In week 6 hebben we de laatste aanpassingen toegevoegd van vorige week.
+<img src="./media/v6.png" width="300px" alt="V6">
+
+- Kleur rood > paars
+- Feedback moment
+- Chat history fixen
+- (Filters werkend krijgen)
+
