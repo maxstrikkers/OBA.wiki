@@ -36,7 +36,7 @@ De huidige zoekfunctie van de OBA voldoet niet aan de behoeften van alle gebruik
 Wij hebben een nieuwe zoekfunctie ontwikkeld die het mogelijk maakt om zowel via een natuurlijke taalchat als met klassieke filteropties naar boeken, cd’s en andere materialen te zoeken. Aan de linkerzijde van de interface bevindt zich een chatvenster waarin gebruikers in gewone taal hun zoekopdrachten kunnen invoeren. De zoekmachine begrijpt deze opdrachten en geeft relevante resultaten terug. Aan de rechterzijde kunnen gebruikers op traditionele wijze filteren en sorteren om hun zoekresultaten verder te verfijnen en precies te vinden wat ze nodig hebben. 
 
 # Uitleg code
-De hoofd functie van ons project is de Chat. Daarvoor hebben wij 2 hoofd functies:
+De hoofd functie van ons project is de Chat. Daarvoor hebben wij deze hoofd functies:
 
 ```js
 chatbot.searchForm.addEventListener("submit", function (event) {
