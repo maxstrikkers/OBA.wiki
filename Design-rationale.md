@@ -36,3 +36,46 @@ De huidige zoekfunctie van de OBA voldoet niet aan de behoeften van alle gebruik
 Wij hebben een nieuwe zoekfunctie ontwikkeld die het mogelijk maakt om zowel via een natuurlijke taalchat als met klassieke filteropties naar boeken, cd’s en andere materialen te zoeken. Aan de linkerzijde van de interface bevindt zich een chatvenster waarin gebruikers in gewone taal hun zoekopdrachten kunnen invoeren. De zoekmachine begrijpt deze opdrachten en geeft relevante resultaten terug. Aan de rechterzijde kunnen gebruikers op traditionele wijze filteren en sorteren om hun zoekresultaten verder te verfijnen en precies te vinden wat ze nodig hebben. 
 
 # Uitleg code
+De hoofd functie van ons project is de Chat. Daarvoor hebben wij 2 hoofd functies:
+
+```js
+chatbot.searchForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const data = {};
+
+    createTempBubbles(chatbot.searchForm, data);
+    showTypingBubble();
+
+    placeholderResults();
+
+    // Verzamelen van bestaande chatbubbels
+    const bubbles = document.querySelectorAll(".bubble");
+    let bubbleData = [];
+    bubbles.forEach((bubble) => {
+        const isRight = bubble.classList.contains("right");
+        const isLeft = bubble.classList.contains("left");
+        if (isRight || isLeft) {
+            bubbleData.push({
+                content: bubble.innerText,
+                class: isRight ? "right" : "left",
+            });
+        }
+    });
+
+    data.bubbles = bubbleData;
+    const url = this.action;
+
+    submitFormData(url, data);
+});
+```
+Als de gebruiker iets intypt in de chat gebeurt er dit:
+
+- Event wordt geprevent zodat het nog niet meteen wordt verstuurd.
+- Data object wordt aangemaakt om straks data in op te slaan.
+- createBubbles functie wordt aangeroepen. Dit zorgt er voor dat de user's input wordt verschenen op het scherm in een bubbel aan de rechter kant. 
+- Als de user's text wordt getoond, gaat de chatbot typen met showTypingBubble. 
+- Wanneer de data wordt getoond bij resultaten dan komt dat er niet meteen te staan. Dus er komt een animatie totdat de data er is met placeholderResults.
+- Om te weten welke bubbles aan de linker of rechter kant moet staan, wordt er een foreach op alle bubbles gedaan. 
+- De data van de bubbles wordt tooegevoegd aan de data object. 
+- De actie van form wordt in url gedaan. Dit is de URL waarnaar het formuliergegevens zal worden verzonden.
+- Als laatste wordt de form gestuurd met de url en data object naar de server gestuurd. 
