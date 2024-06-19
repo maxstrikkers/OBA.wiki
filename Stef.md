@@ -225,7 +225,55 @@ De planning van week 5 was een echte sprint. Het waren de laatste loodjes leggen
 <summary>Week 6</summary>
 
 ## Intro
-Week 6 is vooral de aller laatste loodjes fixen en het voorbereiden van de presentatie. We moeten deze week een presentatie geven voor de opdrachtgever.
+Week 6 is vooral de aller laatste loodjes fixen en het voorbereiden van de presentatie. We moeten deze week een presentatie geven voor de opdrachtgever. deze vind 20 juni plaats om 14:00.
+
+Dit waren de taken die we deze week hebben opgezet voor onszelf:
+
+![todo](https://github.com/maxstrikkers/OBA/assets/91873549/62065048-a2f5-401f-9351-73d8b90b2313)
+
+Ik had mijn taken al behoorlijk snel af dus heb ik het logging van hidde overgenomen.
+
+Mijn taak deze week was dus het fixen van een aantal kleine dingen en het toevoegen van het logging systeem. 
+
+### Logging
+
+Het toevoegen van het logging systeem was een stuk lastiger dan ik initieel dacht. Het idee was dat ik een rating text bubble zou laten zien met een aantal sterren erin die je kon aanklikken om een rating te geven, Deze rating werd dan verstuurd als je op versturen drukte. Wanneer je deze rating gaf zou de alle data die relevant is naar de server worde gestuurd om vervolgens ergens gebruikt te worden. Dit bleek niet zo simpel te zijn. Sinds alle data niet globaal was heb ik de hele structuur om moeten gooien van ons javascript bestand. Maar uiteindelijk en met wat kleine aanpassingen hebben we het toch voor elkaar gekregen.
+
+Nu wordt wanneer je op een ster klikt de rating weggehaald en meteen doorgestuurd naar de server. De onderstaande data wordt hier meegegeven
+
+* Conversation ID
+* Conversation history ( Alle chats in dit gesprek )
+* Results ( Alle titels en bijbehorende dingen )
+* Datum
+* Tijd
+* Rating ( van 1 tot 5 sterren )
+
+Als je wilt kun je dit filteren en doorsturen naar een database of een dashboard waar je alleen de slechte ratings laat zien met de prompts en resultaten. Dit kan handig zijn voor problem solving. Dit wordt gedaan in de /log Route in server.js zoals hieronder:
+
+``` javascript
+app.post('/log', (req, res) => {
+  const logData = req.body;
+  console.log('Received log:', logData);
+  // Process and store logData as needed (e.g., save to a database)
+  res.sendStatus(200);
+});
+```
+
+### Andere taken
+
+Andere taken waar ik aan heb gewerkt deze week zijn onder andere:
+
+* Comments aan de code toevoegen zodat het duidelijker is.
+* Zoekbalk default text aanpassen
+* Zoekkknop icoon aanpassen
+* Filter menu UI aanpassen
+* Auteur weghalen
+
+Dit waren een aantal kleine dingen die gedaan moesten worden, Een beetje finishing touches maken.
+
+### Readme
+
+Hiernaast heb ik ook de readme geschreven met een aantal dingen erin over hoe de applicatie werkt en hoe je hem installeerd.
 
 </details>
 
