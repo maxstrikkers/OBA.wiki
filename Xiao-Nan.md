@@ -17,11 +17,11 @@ Om te zien wie wat doet, hebben wij een [Trello](https://trello.com/b/wH97QJ5V/o
 
 ## Week 1
 ### Intro
-Op de eerste dag hebben wij een vragenlijst opgesteld voor de opdrachtgever. Zie [vragenlijst](https://github.com/maxstrikkers/OBA/wiki/Vragenlijst). We hadden met de opdrachtgever (Mark Vos) afgesproken om op 14-5-24 te ontmoeten in het OBA-gebouw vlak bij het station.
+Op de eerste dag hebben wij een vragenlijst opgesteld voor de opdrachtgever. Zie [vragenlijst](https://github.com/maxstrikkers/OBA/wiki/Notes#vragenlijst). We hadden met de opdrachtgever (Mark Vos) afgesproken om op 14-5-24 te ontmoeten in het OBA-gebouw vlak bij het station.
 
 Daar nam hij ons mee naar de 8e verdieping om te praten over de opdracht. Hij gaf meer informatie over wat precies de bedoeling is, welke API's we moeten gebruiken, en we stelden een schema op om elke week met elkaar af te spreken.
 
-Van het gesprek is er een opname en een [genoteerde versie](https://github.com/maxstrikkers/OBA/wiki/14%E2%80%905%E2%80%9024).
+Van het gesprek is er een opname en een [genoteerde versie](https://github.com/maxstrikkers/OBA/wiki/Notes#14-5).
 
 **Dit wordt van ons verwacht:**
 
@@ -79,7 +79,7 @@ Elke woensdag hebben we een meeting met de opdrachtgever. Deze week bespraken we
 
 <img src="./media/mark-1.jpg" width="700px" alt="Mark 1">
 
-Nadat we de vragen hadden beantwoord, hebben we het ontwerp en de code laten zien. Ze vonden het een leuk ontwerp, maar vroegen zich af of de robot niet te veel afleidt. Ook wilden ze weten hoe de AI zich zal gedragen. Wordt de AI vriendelijk of sarcastisch? Dat is ook iets waar we naar moeten kijken. Het hele gesprek is uitgetypt en te vinden [op deze link](https://github.com/maxstrikkers/OBA/wiki/22%E2%80%905%E2%80%9024).
+Nadat we de vragen hadden beantwoord, hebben we het ontwerp en de code laten zien. Ze vonden het een leuk ontwerp, maar vroegen zich af of de robot niet te veel afleidt. Ook wilden ze weten hoe de AI zich zal gedragen. Wordt de AI vriendelijk of sarcastisch? Dat is ook iets waar we naar moeten kijken. Het hele gesprek is uitgetypt en te vinden [op deze link](https://github.com/maxstrikkers/OBA/wiki/Notes#22-5).
 
 Met de opdrachtgever hebben we een to-dolijst gemaakt voor de komende week:
 
@@ -219,8 +219,6 @@ Verder hebben we het gehad over het design, waarbij Stef conclusies deelde uit e
 - Nieuwe chat knop is niet duidelijk genoeg. 
 
 We hadden ook andere designs laten zien voor een detail page. Nu hebben wij nieuwe designs gemaakt om mee verder te gaan.
-
-Van het gesprek zijn er [notities](https://github.com/maxstrikkers/OBA/wiki/06%E2%80%906%E2%80%9024) gemaakt. 
 
 ## Week 5
 ### Responsive
