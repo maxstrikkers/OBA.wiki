@@ -275,5 +275,9 @@ Dit waren een aantal kleine dingen die gedaan moesten worden, Een beetje finishi
 
 Hiernaast heb ik ook de readme geschreven met een aantal dingen erin over hoe de applicatie werkt en hoe je hem installeerd.
 
+## Oplever presentatie
+
+Donderdag 20 Juni hadden we de presentatie op de OBA voor mark....
+
 </details>
 
