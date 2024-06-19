@@ -263,7 +263,7 @@ Al deze filters zijn filters die de opdrachtgever in het prototype wilt hebben. 
 ## Week 6
 In week 6 hebben we de laatste aanpassingen toegevoegd van vorige week.
 
-<img src="./media/v6.png" width="300px" alt="V6">
+<img src="./media/v6.png" width="700px" alt="V6">
 
 - Kleur rood > paars
 - Feedback moment
