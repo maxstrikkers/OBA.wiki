@@ -130,7 +130,17 @@ Met de opdrachtgever hebben we de verbinding tussen onze website en hun Type Sen
 
 ## Week 4
 ### Testen
-Op de eerste dag hadden we een gesprek met onze coach, Tamara, om te bespreken waar we staan en wat onze volgende stappen zijn. Hoewel de interface klaar is, is het design nog niet 100% goedgekeurd. Een van de vragen waar we nog over moeten beslissen is of we apart gaan filteren of dat we het filteren via de chatbot laten verlopen. Hoewel de opdrachtgever dit graag wil, zijn wij van mening dat dit geen goede oplossing is. Tamara heeft voorgesteld om een A/B-test uit te voeren met de gebruikers om te zien welke aanpak het beste werkt. Hiervoor hebben we een vragenlijst opgesteld voor het testen, die te vinden is via deze [link](https://github.com/maxstrikkers/OBA/wiki/User-test-vragenlijst). We moeten nog beslissen wanneer we deze test gaan uitvoeren.
+Op de eerste dag hadden we een gesprek met onze coach, Tamara, om te bespreken waar we staan en wat onze volgende stappen zijn. Hoewel de interface klaar is, is het design nog niet 100% goedgekeurd. Een van de vragen waar we nog over moeten beslissen is of we apart gaan filteren of dat we het filteren via de chatbot laten verlopen. Hoewel de opdrachtgever dit graag wil, zijn wij van mening dat dit geen goede oplossing is. Tamara heeft voorgesteld om een A/B-test uit te voeren met de gebruikers om te zien welke aanpak het beste werkt. Hiervoor hebben we een vragenlijst opgesteld voor het testen. We moeten nog beslissen wanneer we deze test gaan uitvoeren.
+
+Vragen lijst voor de gebruiker om te testen:
+
+- Intro praatje
+- Hoe zou je beginnen als je een boek zou moeten zoeken? (Ga je gelijk typen of iets anders?)
+- Wat zou je in de search bar intypen?
+- Als je op de filter knop klikt, wat denk je dat er dan gebeurt? 
+- Klik maar op de filter knop. 
+- Als je de search bar hebt gebruikt denk je dat je verder gaat typen met de chat bot om het perfecte boek te vinden of denk je, ik ga zelfstandig filteren?
+- De interface denk je dat dit duidelijk genoeg is of heb je meer input nodig? Zijn er dingen wat je mist of zijn er dingen overbodig?
 
 ### Werkende zoekfunctie
 We hebben er voor gezorgd dat alle data die we terugkrijgen van AI ingeladen wordt in de chatbot op de pagina. Tot nu toe hebben wij dit: 
