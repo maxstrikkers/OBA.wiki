@@ -13,6 +13,7 @@ Om te zien wie wat doet, hebben wij een [Trello](https://trello.com/b/wH97QJ5V/o
 - [Week 3](#week-3)
 - [Week 4](#week-4)
 - [Week 5](#week-5)
+- [Week 6](#week-6)
 
 ## Week 1
 ### Intro
