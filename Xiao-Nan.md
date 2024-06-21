@@ -279,3 +279,5 @@ In week 6 hebben we de laatste aanpassingen toegevoegd van vorige week.
 - Chat history fixen
 - (Filters werkend krijgen)
 
+We hebben gepresenteerd aan Mark, hij was enthausiast en blij met het eind resultaat. =)
+
